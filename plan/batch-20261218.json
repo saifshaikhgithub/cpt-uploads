@@ -169,5 +169,24 @@
    "physics",
    "space facts"
   ]
+ },
+ {
+  "folder": "gps",
+  "file": "gps-einstein-short.mp4",
+  "title": "Your Phone Uses Einstein Every Day 🛰️ #shorts",
+  "publishAt": "2026-12-21T19:00:00+05:30",
+  "text": "GPS only works because of Einstein. Satellites orbit about 20,000 km up, where weaker gravity makes their atomic clocks run about 45 microseconds a day fast, while their speed (about 14,000 km/h) slows them by about 7. Net: about 38 microseconds a day. Light covers about 300 m per microsecond, so without relativity corrections, positions would drift by roughly 10 km every day.\n\nSources: Ashby, Living Reviews in Relativity (2003); NIST.\nImages: Deep Space Atomic Clock (NASA/JPL); Earth (NASA). 3D spacetime and equation animations made with Manim; other visuals are illustrations.\n\n#physics #einstein #space #shorts",
+  "tags": [
+   "GPS",
+   "Einstein",
+   "relativity",
+   "time dilation",
+   "general relativity",
+   "atomic clock",
+   "spacetime",
+   "physics",
+   "space",
+   "science facts"
+  ]
  }
 ]
