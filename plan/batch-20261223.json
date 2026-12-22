@@ -1,5 +1,5 @@
 {
- "note": "40 Shorts, max 3 uploads a day. This file wins over any names listed in a reminder. storyParts: details in batch-tmh.json. format=visual vs narrated: compare views of both around 31 Dec.",
+ "note": "40 Shorts, max 3 uploads a day. This file wins over any names listed in a reminder. storyParts: details in batch-tmh.json. format=visual vs narrated: compare views of both around 31 Dec. Visual ones are the ~1:20 versions (v4/L); 23 s cuts of nine of them are kept in v4/short23.",
  "storyParts": {
   "2026-12-23": "tmh1",
   "2026-12-24": "tmh2",
@@ -11,11 +11,11 @@
  "shorts": [
   {
    "id": "approach",
-   "source": "/home/claude/v4/s/approach/approach-short.mp4",
+   "source": "/home/claude/v4/L/approach/approach-short.mp4",
    "file": "approach-short.mp4",
    "title": "Jupiter Is Coming. Keep Watching the Sky 🪐 #shorts",
    "categoryId": 28,
-   "text": "What if Jupiter drifted closer and closer to Earth? At the Moon's distance it would look 40 times wider than our Moon. At around 100,000 km, its gravity would tear Earth apart into a ring. (Don't worry, it isn't actually moving.)\n\nSizes, distances and Roche limit worked out from NASA planetary data\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "What if Jupiter drifted closer and closer to Earth? First the radiation, then the Moon gets thrown out, then the oceans go. At around 100,000 km its gravity would tear Earth apart into a ring. (Don't worry, it isn't actually moving.)\n\nSizes, distances and Roche limit worked out from NASA planetary data.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "Jupiter",
     "what if",
@@ -28,7 +28,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-23",
    "publishAt": "2026-12-23T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-23",
@@ -54,11 +55,11 @@
   },
   {
    "id": "size",
-   "source": "/home/claude/v4/s/size/size-short.mp4",
+   "source": "/home/claude/v4/L/size/size-short.mp4",
    "file": "size-short.mp4",
    "title": "How Big Does It Get? 🤯 Moon to the Biggest Black Hole #shorts",
    "categoryId": 28,
-   "text": "Moon, Earth, Jupiter, the Sun, Betelgeuse, Stephenson 2-18, TON 618. Every step is to scale.\n\nSources: NASA; star sizes are published estimates (Stephenson 2-18 is very uncertain); TON 618 uses the 40 billion solar mass estimate (Ge et al. 2019)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Moon, Earth, Saturn, Jupiter, the Sun, Betelgeuse, Stephenson 2-18, TON 618, and then bigger. Every step is to scale.\n\nSources: NASA; star sizes are published estimates (Stephenson 2-18 is very uncertain); TON 618 uses the 40 billion solar mass estimate (Ge et al. 2019).\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "size comparison",
     "universe size comparison",
@@ -71,7 +72,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-24",
    "publishAt": "2026-12-24T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-24",
@@ -96,11 +98,11 @@
   },
   {
    "id": "fit",
-   "source": "/home/claude/v4/s/fit/fit-short.mp4",
+   "source": "/home/claude/v4/L/fit/fit-short.mp4",
    "file": "fit-short.mp4",
    "title": "How Many Earths Fit Inside Each Planet? 🌍 #shorts",
    "categoryId": 28,
-   "text": "63 in Uranus, 763 in Saturn, 1,321 in Jupiter, 1.3 million in the Sun. And then there's Stephenson 2-18. Counted by volume.\n\nSource: NASA planetary fact sheets\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "How many Moons fit inside Earth? How many Earths inside Jupiter? How many Suns inside Betelgeuse? It keeps going until TON 618, which could hold about 5 quadrillion Suns. Counted by volume.\n\nSources: NASA planetary fact sheets; star and black hole sizes are published estimates.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "how many earths fit",
     "planet size comparison",
@@ -113,7 +115,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-25",
    "publishAt": "2026-12-25T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-25",
@@ -138,11 +141,11 @@
   },
   {
    "id": "race",
-   "source": "/home/claude/v4/s/race/race-short.mp4",
+   "source": "/home/claude/v4/L/race/race-short.mp4",
    "file": "race-short.mp4",
    "title": "Planet Race at REAL Speed 🏁 Wait for the Last One #shorts",
    "categoryId": 28,
-   "text": "All 8 planets racing at their real orbital speeds. Then humanity's fastest machine shows up. Then light.\n\nSources: NASA planetary fact sheets, Parker Solar Probe (about 692,000 km/h)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Round 1: the planets. Round 2: the fastest machines we ever built. Round 3: a star thrown out by a black hole at 1,755 km/s. Then light shows up.\n\nSources: NASA planetary fact sheets, Parker Solar Probe (about 692,000 km/h), S5-HVS1 (Koposov et al. 2020).\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "planet race",
     "planet speed",
@@ -155,7 +158,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-26",
    "publishAt": "2026-12-26T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-26",
@@ -180,11 +184,11 @@
   },
   {
    "id": "swap",
-   "source": "/home/claude/v4/s/swap/swap-short.mp4",
+   "source": "/home/claude/v4/L/swap/swap-short.mp4",
    "file": "swap-short.mp4",
    "title": "What If Jupiter Was Our Moon? 🌕 #shorts",
    "categoryId": 28,
-   "text": "Every planet at the Moon's distance, at its true size in the sky. The Sun is the last one, and it doesn't go well.\n\nSizes worked out from NASA planetary data at 384,400 km\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Every planet put at the Moon's distance, at its true size in the sky. Then a black hole as heavy as the Moon. The Sun is the last one, and it doesn't go well.\n\nSizes and tides worked out from NASA planetary data at 384,400 km.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "what if",
     "planets instead of moon",
@@ -197,7 +201,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-27",
    "publishAt": "2026-12-27T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-27",
@@ -222,11 +227,11 @@
   },
   {
    "id": "jump",
-   "source": "/home/claude/v4/s/jump/jump-short.mp4",
+   "source": "/home/claude/v4/L/jump/jump-short.mp4",
    "file": "jump-short.mp4",
    "title": "How High Could You Jump on Other Worlds? 👨‍🚀 #shorts",
    "categoryId": 28,
-   "text": "The same half-meter jump on Jupiter, Mars, the Moon, Pluto, Enceladus, Deimos and a comet. On the last one, you never come back down.\n\nWorked out from NASA and ESA surface gravity data, same push-off as a 0.5 m jump on Earth, no spacesuit weight\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "The same half-meter jump on 14 worlds, from Jupiter to Pluto to Deimos, where you'd go up almost 3 kilometers. On the last one, a comet, you never come back down.\n\nWorked out from NASA and ESA surface gravity data, same push-off as a 0.5 m jump on Earth, no spacesuit weight.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "how high can you jump",
     "gravity comparison",
@@ -239,7 +244,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-28",
    "publishAt": "2026-12-28T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-28",
@@ -264,11 +270,11 @@
   },
   {
    "id": "theia",
-   "source": "/home/claude/v4/s/theia/theia-short.mp4",
+   "source": "/home/claude/v4/L/theia/theia-short.mp4",
    "file": "theia-short.mp4",
    "title": "The Day the Moon Was Born 💥 #shorts",
    "categoryId": 28,
-   "text": "About 4.5 billion years ago, a Mars-sized world called Theia is thought to have hit Earth. The wreckage may have become the Moon, possibly in just hours.\n\nSource: NASA Ames / Durham University simulations (Kegerreis et al. 2022)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "About 4.5 billion years ago, a Mars-sized world called Theia is thought to have hit Earth. The wreckage may have become the Moon, possibly in just hours, and pieces of Theia may still be deep under our feet.\n\nSources: NASA Ames / Durham University simulations (Kegerreis et al. 2022); mantle blobs: Yuan et al. 2023 (Nature).\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "Theia",
     "how the moon was made",
@@ -281,7 +287,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-29",
    "publishAt": "2026-12-29T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-29",
@@ -306,11 +313,11 @@
   },
   {
    "id": "light",
-   "source": "/home/claude/v4/s/light/light-short.mp4",
+   "source": "/home/claude/v4/L/light/light-short.mp4",
    "file": "light-short.mp4",
    "title": "The Speed of Light Is Painfully SLOW 🐌 #shorts",
    "categoryId": 28,
-   "text": "7.5 laps of Earth in a second. Then try Mars, or Voyager 1, which passed one full light-day from Earth on 18 November 2026.\n\nSource: NASA (Voyager 1 one light-day milestone). Voyager image: NASA/JPL-Caltech\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "7.5 laps of Earth in a second. Then try Mars, Jupiter, Pluto, Voyager 1, the nearest star and the far side of the galaxy.\n\nSource: NASA. Voyager image: NASA/JPL-Caltech.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "speed of light",
     "Voyager 1",
@@ -323,7 +330,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-29",
    "publishAt": "2026-12-30T13:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-30",
@@ -348,11 +356,11 @@
   },
   {
    "id": "zoom",
-   "source": "/home/claude/v4/s/zoom/zoom-short.mp4",
+   "source": "/home/claude/v4/L/zoom/zoom-short.mp4",
    "file": "zoom-short.mp4",
-   "title": "From You to the Edge of the Universe in 20 Seconds 🌌 #shorts",
+   "title": "Zoom Out to the Edge of the Universe, Then Go INSIDE You 🌌 #shorts",
    "categoryId": 28,
-   "text": "One zoom out: you, Earth, the Moon, the solar system, the Milky Way, and everything we can see.\n\nSources: NASA; galaxy count is an estimate\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "From you to Earth, the Milky Way and everything we can see. Then the other way: your skin, your blood, your DNA, one atom, and the quarks inside it.\n\nSources: NASA, CERN; galaxy count is an estimate.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "zoom out universe",
     "universe size",
@@ -365,7 +373,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-30",
    "publishAt": "2026-12-30T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-30",
@@ -390,11 +399,11 @@
   },
   {
    "id": "aster",
-   "source": "/home/claude/v4/s/aster/aster-short.mp4",
+   "source": "/home/claude/v4/L/aster/aster-short.mp4",
    "file": "aster-short.mp4",
-   "title": "Asteroids That Hit Us. One Is Coming Back ☄️ #shorts",
+   "title": "How Big Do Space Rocks Get? One Is Coming Back ☄️ #shorts",
    "categoryId": 28,
-   "text": "Chelyabinsk, Tunguska, the dinosaur killer, and Apophis, which passes closer than TV satellites on Friday, April 13, 2029. NASA says it will safely miss.\n\nSources: NASA, ESA\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "From a 4 meter rock that burns up about once a year, to the dinosaur killer, to the world that may have made our Moon. And Apophis, which passes closer than TV satellites on Friday, April 13, 2029. NASA says it will safely miss.\n\nSources: NASA, ESA.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "Apophis",
     "asteroid size comparison",
@@ -407,7 +416,8 @@
    "needsVoice": false,
    "uploadDay": "2026-12-31",
    "publishAt": "2026-12-31T21:30:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2026-12-31",
@@ -432,11 +442,11 @@
   },
   {
    "id": "sand",
-   "source": "/home/claude/v4/s/sand/sand-short.mp4",
+   "source": "/home/claude/v4/L/sand/sand-short.mp4",
    "file": "sand-short.mp4",
    "title": "If Earth Was a Grain of Sand, How Big Is the Universe? ⏳ #shorts",
    "categoryId": 28,
-   "text": "At that scale the Sun is a small plum, the nearest star is about 1,576 km away, and the universe is still 3.6 light-years wide.\n\nWorked out from NASA distances with Earth shrunk to 0.5 mm\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "At that scale the Sun is a small plum, Voyager 1 is 1 km away, TON 618 is wider than Everest is tall, and the universe is still 3.6 light-years wide.\n\nWorked out from NASA distances with Earth shrunk to 0.5 mm.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "grain of sand",
     "scale of the universe",
@@ -449,15 +459,16 @@
    "needsVoice": false,
    "uploadDay": "2026-12-31",
    "publishAt": "2027-01-01T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "id": "shrink",
-   "source": "/home/claude/v4/s/shrink/shrink-short.mp4",
+   "source": "/home/claude/v4/L/shrink/shrink-short.mp4",
    "file": "shrink-short.mp4",
    "title": "How Small to Become a Black Hole? ⚫ #shorts",
    "categoryId": 28,
-   "text": "Earth would be a marble. The Sun would be a small town. All 8 billion of us together? About one proton.\n\nSchwarzschild radius worked out from NASA masses; humanity taken as about 500 billion kg\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Mars would be a lentil. Earth would be a marble. The Sun would be a small town. All 8 billion of us together? About one proton.\n\nSchwarzschild radius worked out from NASA masses; Gaia BH1: El-Badry et al. 2023; humanity taken as about 500 billion kg.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "black hole",
     "Schwarzschild radius",
@@ -470,7 +481,8 @@
    "needsVoice": false,
    "uploadDay": "2027-01-01",
    "publishAt": "2027-01-01T21:30:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2027-01-01",
@@ -495,11 +507,11 @@
   },
   {
    "id": "drop",
-   "source": "/home/claude/v4/s/drop/drop-short.mp4",
+   "source": "/home/claude/v4/L/drop/drop-short.mp4",
    "file": "drop-short.mp4",
-   "title": "Same Ball, Different Planets. Watch the Moon 🌕 #shorts",
+   "title": "Same Ball Dropped on 8 Worlds. The Last One Takes a MINUTE 🪨 #shorts",
    "categoryId": 28,
-   "text": "A 500 meter drop with no air, in real time, on a neutron star, the Sun, Jupiter, Earth, Mars and the Moon.\n\nWorked out from NASA surface gravity data\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "A 500 meter drop with no air, in real time, on a neutron star, the Sun, Jupiter, Earth, Mars, the Moon, Pluto and Ceres.\n\nWorked out from NASA surface gravity data.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "gravity comparison",
     "planet gravity",
@@ -512,15 +524,16 @@
    "needsVoice": false,
    "uploadDay": "2027-01-01",
    "publishAt": "2027-01-02T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "id": "sundeath",
-   "source": "/home/claude/v4/s/sundeath/sundeath-short.mp4",
+   "source": "/home/claude/v4/L/sundeath/sundeath-short.mp4",
    "file": "sundeath-short.mp4",
    "title": "Your View for the Next 8 Billion Years ☀️ #shorts",
    "categoryId": 28,
-   "text": "The oceans go first. Then the Sun swells up 250 times wider and probably swallows Earth.\n\nSource: Schroder & Smith 2008; dates are model estimates\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Voyager keeps flying. Betelgeuse explodes. The oceans go. Then the Sun swells up 250 times wider and probably swallows Earth.\n\nSources: Schroder & Smith 2008 (Sun), NASA Goddard (Saturn's rings), Sawala et al. 2025 (Andromeda). Dates are model estimates.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "death of the sun",
     "future of earth",
@@ -533,7 +546,8 @@
    "needsVoice": false,
    "uploadDay": "2027-01-02",
    "publishAt": "2027-01-02T21:30:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2027-01-02",
@@ -558,11 +572,11 @@
   },
   {
    "id": "spin",
-   "source": "/home/claude/v4/s/spin/spin-short.mp4",
+   "source": "/home/claude/v4/L/spin/spin-short.mp4",
    "file": "spin-short.mp4",
    "title": "How Fast Every Planet Spins (Then This Star Shows Up) 🌀 #shorts",
    "categoryId": 28,
-   "text": "One second here is 10 hours in real life. Then meet a pulsar that spins 716 times every second.\n\nSources: NASA; PSR J1748-2446ad (Hessels et al. 2006)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Venus turns slower than a jogger. Jupiter does a full turn in under 10 hours. A small asteroid does it in 43 seconds. Then meet a pulsar that spins 716 times every second.\n\nSources: NASA; 2008 HJ (R. Miles, Faulkes Telescope South, 2008); PSR J1748-2446ad (Hessels et al. 2006).\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "planet rotation",
     "how fast do planets spin",
@@ -575,15 +589,16 @@
    "needsVoice": false,
    "uploadDay": "2027-01-02",
    "publishAt": "2027-01-03T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "id": "between",
-   "source": "/home/claude/v4/s/between/between-short.mp4",
+   "source": "/home/claude/v4/L/between/between-short.mp4",
    "file": "between-short.mp4",
    "title": "Do ALL the Planets Fit Between Earth and the Moon? 🤔 #shorts",
    "categoryId": 28,
-   "text": "Almost. At the Moon's average distance they miss by about 3,700 km. At its farthest, they all fit.\n\nWorked out surface to surface from NASA mean diameters\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "29 Earths fit before the Moon. 221 million people could stand on each other's heads. So do all the other planets fit? Almost. At the Moon's average distance they miss by about 3,700 km. At its farthest, they all fit.\n\nWorked out surface to surface from NASA mean diameters.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "planets between earth and moon",
     "distance to moon",
@@ -596,7 +611,8 @@
    "needsVoice": false,
    "uploadDay": "2027-01-03",
    "publishAt": "2027-01-03T21:30:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2027-01-03",
@@ -621,11 +637,11 @@
   },
   {
    "id": "hot",
-   "source": "/home/claude/v4/s/hot/hot-short.mp4",
+   "source": "/home/claude/v4/L/hot/hot-short.mp4",
    "file": "hot-short.mp4",
    "title": "How Hot Can It Get? The Last One Is on Earth 🔥 #shorts",
    "categoryId": 28,
-   "text": "From absolute zero to 5.5 trillion degrees, the hottest temperature ever made, at CERN in Switzerland.\n\nSources: WMO records, NASA, CERN ALICE (2012)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "From absolute zero to 5.5 trillion degrees, the hottest temperature ever made, at CERN in Switzerland.\n\nSources: WMO records, NASA, CERN ALICE (2012). Lightning and supernova figures are typical estimates.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "hottest thing in the universe",
     "temperature comparison",
@@ -638,15 +654,16 @@
    "needsVoice": false,
    "uploadDay": "2027-01-03",
    "publishAt": "2027-01-04T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "id": "music",
-   "source": "/home/claude/v4/s/music/music-short.mp4",
+   "source": "/home/claude/v4/L/music/music-short.mp4",
    "file": "music-short.mp4",
-   "title": "These 7 Planets Make Music 🎵 #shorts",
+   "title": "These Planets Make MUSIC 🎵 Wait for the End #shorts",
    "categoryId": 28,
-   "text": "The TRAPPIST-1 planets orbit in a rhythm of 24:15:9:6:4:3:2. Give each one a note, and wait until they all line up.\n\nSource: NASA / Luger et al. 2017. Notes are ours, the rhythm is real\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Jupiter's moons keep a 4:2:1 beat. The TOI-178 planets go 18:9:6:4:3. And TRAPPIST-1 goes 24:15:9:6:4:3:2. Give each one a note, and wait until they all line up.\n\nSources: NASA; Luger et al. 2017; Leleu et al. 2021 (ESO/CHEOPS). The notes are ours, the rhythm is real.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "TRAPPIST-1",
     "planets music",
@@ -659,7 +676,8 @@
    "needsVoice": false,
    "uploadDay": "2027-01-04",
    "publishAt": "2027-01-04T21:30:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2027-01-04",
@@ -684,11 +702,11 @@
   },
   {
    "id": "sunsets",
-   "source": "/home/claude/v4/s/sunsets/sunsets-short.mp4",
+   "source": "/home/claude/v4/L/sunsets/sunsets-short.mp4",
    "file": "sunsets-short.mp4",
-   "title": "The Same Sunset on 9 Different Worlds 🌅 #shorts",
+   "title": "The Same Sunset on 16 Different Worlds 🌅 #shorts",
    "categoryId": 28,
-   "text": "Mars has blue sunsets. On Pluto the Sun is just a bright star. And on KELT-9b, the star looks about 70 times wider than our Sun.\n\nStar sizes in the sky worked out from NASA data; sky colours are artist's impressions\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Mars has blue sunsets. Kepler-16b has two Suns. And on KELT-9b, the star looks about 70 times wider than our Sun.\n\nStar sizes in the sky worked out from NASA data; sky colours are artist's impressions.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "sunset on mars",
     "sunset on other planets",
@@ -701,15 +719,16 @@
    "needsVoice": false,
    "uploadDay": "2027-01-04",
    "publishAt": "2027-01-05T19:00:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "id": "plane",
-   "source": "/home/claude/v4/s/plane/plane-short.mp4",
+   "source": "/home/claude/v4/L/plane/plane-short.mp4",
    "file": "plane-short.mp4",
    "title": "Flying a Plane Around the Biggest Things in Space ✈️ #shorts",
    "categoryId": 28,
-   "text": "Around the Moon: 12 hours. Around the Sun: 7 months. Around TON 618: about 94,000 years.\n\nWorked out at 900 km/h without stopping; star and black hole sizes are published estimates\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "text": "Around the Moon: 12 hours. Around the Sun: 7 months. Around Stephenson 2-18: 1,190 years. Around TON 618: about 94,000 years.\n\nWorked out at 900 km/h without stopping; star and black hole sizes are published estimates.\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
     "size comparison",
     "TON 618",
@@ -722,7 +741,8 @@
    "needsVoice": false,
    "uploadDay": "2027-01-05",
    "publishAt": "2027-01-05T21:30:00+05:30",
-   "format": "visual"
+   "format": "visual",
+   "lengthTarget": "~1:20"
   },
   {
    "uploadDay": "2027-01-05",
