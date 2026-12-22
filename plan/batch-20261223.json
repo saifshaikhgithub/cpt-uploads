@@ -1,5 +1,5 @@
 {
- "note": "3 uploads a day (vidIQ). storyParts are in batch-tmh.json; this split replaces the 3+3 days there.",
+ "note": "40 Shorts, max 3 uploads a day. This file wins over any names listed in a reminder. storyParts: details in batch-tmh.json. format=visual vs narrated: compare views of both around 31 Dec.",
  "storyParts": {
   "2026-12-23": "tmh1",
   "2026-12-24": "tmh2",
@@ -10,12 +10,33 @@
  },
  "shorts": [
   {
+   "id": "approach",
+   "source": "/home/claude/v4/s/approach/approach-short.mp4",
+   "file": "approach-short.mp4",
+   "title": "Jupiter Is Coming. Keep Watching the Sky 🪐 #shorts",
+   "categoryId": 28,
+   "text": "What if Jupiter drifted closer and closer to Earth? At the Moon's distance it would look 40 times wider than our Moon. At around 100,000 km, its gravity would tear Earth apart into a ring. (Don't worry, it isn't actually moving.)\n\nSizes, distances and Roche limit worked out from NASA planetary data\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "Jupiter",
+    "what if",
+    "Jupiter close to Earth",
+    "Roche limit",
+    "space simulation",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-23",
+   "publishAt": "2026-12-23T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
    "uploadDay": "2026-12-23",
    "id": "scary",
    "source": "/home/claude/v3/s/scary/scary-short.mp4",
    "file": "scary-short.mp4",
    "title": "3 Space Facts That Are Actually Scary 😨 #shorts",
-   "publishAt": "2026-12-23T19:00:00+05:30",
+   "publishAt": "2026-12-24T13:00:00+05:30",
    "categoryId": 28,
    "text": "A building-sized asteroid we only spotted two days after it flew past. An invisible black hole drifting alone through our galaxy. And the solar storm that missed Earth by about a week in 2012.\n\nSources: NASA (2023 NT1; July 2012 solar superstorm), Hubble/STScI (OGLE-2011-BLG-0462)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -28,15 +49,37 @@
     "NASA",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-23",
+   "id": "size",
+   "source": "/home/claude/v4/s/size/size-short.mp4",
+   "file": "size-short.mp4",
+   "title": "How Big Does It Get? 🤯 Moon to the Biggest Black Hole #shorts",
+   "categoryId": 28,
+   "text": "Moon, Earth, Jupiter, the Sun, Betelgeuse, Stephenson 2-18, TON 618. Every step is to scale.\n\nSources: NASA; star sizes are published estimates (Stephenson 2-18 is very uncertain); TON 618 uses the 40 billion solar mass estimate (Ge et al. 2019)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "size comparison",
+    "universe size comparison",
+    "TON 618",
+    "Stephenson 2-18",
+    "planet size comparison",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-24",
+   "publishAt": "2026-12-24T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2026-12-24",
    "id": "drive",
    "source": "/home/claude/v3/s/drive/drive-short.mp4",
    "file": "drive-short.mp4",
    "title": "How Long Would It Take to DRIVE to Space? 🚗 #shorts",
-   "publishAt": "2026-12-24T13:00:00+05:30",
+   "publishAt": "2026-12-25T13:00:00+05:30",
    "categoryId": 28,
    "text": "At 100 km/h, straight up, space is one hour away. The Moon takes about five months. The nearest star? 46 million years.\n\nDistances: NASA. Space boundary: the 100 km Karman line\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -48,47 +91,29 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-24",
-   "id": "ton618",
-   "source": "/home/claude/v3/s/ton618/ton618-short.mp4",
-   "file": "ton618-short.mp4",
-   "title": "This Black Hole Is Bigger Than Our Solar System ⚫ #shorts",
-   "publishAt": "2026-12-24T19:00:00+05:30",
+   "id": "fit",
+   "source": "/home/claude/v4/s/fit/fit-short.mp4",
+   "file": "fit-short.mp4",
+   "title": "How Many Earths Fit Inside Each Planet? 🌍 #shorts",
    "categoryId": 28,
-   "text": "TON 618 weighs about 40 billion Suns by a newer estimate, and an older one said 66 billion. Light itself would need days to cross a gap that wide.\n\nSources: Ge et al. 2019 (about 40 billion solar masses), Shemmer et al. 2004 (66 billion). Voyager image: NASA/JPL-Caltech\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "text": "63 in Uranus, 763 in Saturn, 1,321 in Jupiter, 1.3 million in the Sun. And then there's Stephenson 2-18. Counted by volume.\n\nSource: NASA planetary fact sheets\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
-    "TON 618",
-    "biggest black hole",
-    "black hole",
-    "supermassive black hole",
-    "Voyager 1",
-    "space facts",
+    "how many earths fit",
+    "planet size comparison",
+    "Jupiter",
+    "Sun",
+    "satisfying simulation",
+    "space",
     "cosmic plot twist"
    ],
-   "needsVoice": false
-  },
-  {
-   "uploadDay": "2026-12-24",
-   "id": "venus",
-   "source": "/home/claude/v3/s/venus/venus-short.mp4",
-   "file": "venus-short.mp4",
-   "title": "A Day Here Is Longer Than a YEAR 🤯 #shorts",
-   "publishAt": "2026-12-25T13:00:00+05:30",
-   "categoryId": 28,
-   "text": "Venus takes 243 Earth days to spin once, but only 225 to go around the Sun. It also spins backwards, and nobody knows for sure why.\n\nSource: NASA Venus facts\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
-   "tags": [
-    "Venus",
-    "day longer than year",
-    "Venus facts",
-    "planet facts",
-    "solar system",
-    "space facts",
-    "cosmic plot twist"
-   ],
-   "needsVoice": false
+   "needsVoice": false,
+   "uploadDay": "2026-12-25",
+   "publishAt": "2026-12-25T19:00:00+05:30",
+   "format": "visual"
   },
   {
    "uploadDay": "2026-12-25",
@@ -96,7 +121,7 @@
    "source": "/home/claude/v3/s/eclipse/eclipse-short.mp4",
    "file": "eclipse-short.mp4",
    "title": "The Sun Disappears for 6 Minutes in 2027 🌑 #shorts",
-   "publishAt": "2026-12-25T19:00:00+05:30",
+   "publishAt": "2026-12-26T13:00:00+05:30",
    "categoryId": 28,
    "text": "On 2 August 2027 a total solar eclipse crosses southern Spain, North Africa, Egypt and Saudi Arabia. It peaks at 6 minutes 23 seconds, and there won't be a longer one until 2114. Never look at the partial phases without certified eclipse glasses.\n\nSource: NASA eclipse predictions (Fred Espenak)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -108,15 +133,37 @@
     "space news",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-25",
+   "id": "race",
+   "source": "/home/claude/v4/s/race/race-short.mp4",
+   "file": "race-short.mp4",
+   "title": "Planet Race at REAL Speed 🏁 Wait for the Last One #shorts",
+   "categoryId": 28,
+   "text": "All 8 planets racing at their real orbital speeds. Then humanity's fastest machine shows up. Then light.\n\nSources: NASA planetary fact sheets, Parker Solar Probe (about 692,000 km/h)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "planet race",
+    "planet speed",
+    "Parker Solar Probe",
+    "speed of light",
+    "simulation",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-26",
+   "publishAt": "2026-12-26T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2026-12-26",
    "id": "titan",
    "source": "/home/claude/v3/s/titan/titan-short.mp4",
    "file": "titan-short.mp4",
    "title": "The Only Moon Where You Could FLY 🪽 #shorts",
-   "publishAt": "2026-12-26T13:00:00+05:30",
+   "publishAt": "2026-12-27T13:00:00+05:30",
    "categoryId": 28,
    "text": "Titan's air is four times denser than ours and its gravity is weaker than our Moon's. Strap on wings and flapping your arms could actually work. NASA's Dragonfly drone is planned to launch in 2028.\n\nSource: NASA (Titan, Dragonfly mission)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -128,35 +175,79 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-26",
-   "id": "mercury",
-   "source": "/home/claude/v3/s/mercury/mercury-short.mp4",
-   "file": "mercury-short.mp4",
-   "title": "The Planet Where the Sun Rises TWICE 🌅 #shorts",
-   "publishAt": "2026-12-26T19:00:00+05:30",
+   "id": "swap",
+   "source": "/home/claude/v4/s/swap/swap-short.mp4",
+   "file": "swap-short.mp4",
+   "title": "What If Jupiter Was Our Moon? 🌕 #shorts",
    "categoryId": 28,
-   "text": "On parts of Mercury the Sun rises, stops, goes backwards, sets, and rises again. One full day there lasts 176 Earth days, and there's ice in craters that never see sunlight.\n\nSource: NASA (Mercury facts, MESSENGER)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "text": "Every planet at the Moon's distance, at its true size in the sky. The Sun is the last one, and it doesn't go well.\n\nSizes worked out from NASA planetary data at 384,400 km\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
-    "Mercury",
-    "double sunrise",
-    "Mercury facts",
-    "MESSENGER",
-    "solar system",
+    "what if",
+    "planets instead of moon",
+    "Jupiter",
+    "Saturn",
+    "night sky",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-27",
+   "publishAt": "2026-12-27T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2026-12-27",
+   "id": "ton618",
+   "source": "/home/claude/v3/s/ton618/ton618-short.mp4",
+   "file": "ton618-short.mp4",
+   "title": "This Black Hole Is Bigger Than Our Solar System ⚫ #shorts",
+   "publishAt": "2026-12-28T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "TON 618 weighs about 40 billion Suns by a newer estimate, and an older one said 66 billion. Light itself would need days to cross a gap that wide.\n\nSources: Ge et al. 2019 (about 40 billion solar masses), Shemmer et al. 2004 (66 billion). Voyager image: NASA/JPL-Caltech\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "TON 618",
+    "biggest black hole",
+    "black hole",
+    "supermassive black hole",
+    "Voyager 1",
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-26",
+   "id": "jump",
+   "source": "/home/claude/v4/s/jump/jump-short.mp4",
+   "file": "jump-short.mp4",
+   "title": "How High Could You Jump on Other Worlds? 👨‍🚀 #shorts",
+   "categoryId": 28,
+   "text": "The same half-meter jump on Jupiter, Mars, the Moon, Pluto, Enceladus, Deimos and a comet. On the last one, you never come back down.\n\nWorked out from NASA and ESA surface gravity data, same push-off as a 0.5 m jump on Earth, no spacesuit weight\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "how high can you jump",
+    "gravity comparison",
+    "Moon gravity",
+    "Deimos",
+    "comet 67P",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-28",
+   "publishAt": "2026-12-28T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2026-12-28",
    "id": "jupiter",
    "source": "/home/claude/v3/s/jupiter/jupiter-short.mp4",
    "file": "jupiter-short.mp4",
    "title": "What If You Fell Into Jupiter? 🪐 #shorts",
-   "publishAt": "2026-12-27T13:00:00+05:30",
+   "publishAt": "2026-12-29T13:00:00+05:30",
    "categoryId": 28,
    "text": "There's no ground to hit. NASA's Galileo probe dove in back in 1995 at 170,000 km/h and lasted 58 minutes before the heat and pressure ended it.\n\nSource: NASA (Galileo probe)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -168,35 +259,37 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-27",
-   "id": "neutrino",
-   "source": "/home/claude/v3/s/neutrino/neutrino-short.mp4",
-   "file": "neutrino-short.mp4",
-   "title": "100 Trillion Things Just Went Through You 👻 #shorts",
-   "publishAt": "2026-12-27T19:00:00+05:30",
+   "id": "theia",
+   "source": "/home/claude/v4/s/theia/theia-short.mp4",
+   "file": "theia-short.mp4",
+   "title": "The Day the Moon Was Born 💥 #shorts",
    "categoryId": 28,
-   "text": "Neutrinos are ghost particles, mostly from the Sun. About 100 trillion pass through your body every second. Catching one takes a cubic kilometer of ice at the South Pole.\n\nSources: IceCube Neutrino Observatory, Fermilab\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "text": "About 4.5 billion years ago, a Mars-sized world called Theia is thought to have hit Earth. The wreckage may have become the Moon, possibly in just hours.\n\nSource: NASA Ames / Durham University simulations (Kegerreis et al. 2022)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
-    "neutrinos",
-    "ghost particles",
-    "IceCube",
-    "particle physics",
-    "South Pole",
-    "science facts",
+    "Theia",
+    "how the moon was made",
+    "giant impact",
+    "Moon",
+    "Earth history",
+    "space",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "uploadDay": "2026-12-29",
+   "publishAt": "2026-12-29T19:00:00+05:30",
+   "format": "visual"
   },
   {
-   "uploadDay": "2026-12-27",
+   "uploadDay": "2026-12-29",
    "id": "io",
    "source": "/home/claude/v3/s/io/io-short.mp4",
    "file": "io-short.mp4",
    "title": "This Moon Has 400 Active Volcanoes 🌋 #shorts",
-   "publishAt": "2026-12-28T13:00:00+05:30",
+   "publishAt": "2026-12-30T09:00:00+05:30",
    "categoryId": 28,
    "text": "Jupiter squeezes Io so hard that the solid ground rises and falls by up to 100 meters. In 2024, NASA's Juno saw one eruption put out about six times the power of every power plant on Earth.\n\nSource: NASA (Io, Juno mission)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -208,130 +301,32 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": false
+   "needsVoice": false,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-28",
-   "id": "rings",
-   "source": "/home/claude/v3/s/rings/rings-short.mp4",
-   "file": "rings-short.mp4",
-   "title": "Saturn Is Losing Its Rings Right Now 🪐 #shorts",
-   "publishAt": "2026-12-28T19:00:00+05:30",
+   "id": "light",
+   "source": "/home/claude/v4/s/light/light-short.mp4",
+   "file": "light-short.mp4",
+   "title": "The Speed of Light Is Painfully SLOW 🐌 #shorts",
    "categoryId": 28,
-   "text": "Ring rain drains up to an Olympic pool of water every half hour. In the worst case, Saturn's rings could be gone in under 100 million years.\n\nSource: NASA Goddard (O'Donoghue et al. 2018)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "text": "7.5 laps of Earth in a second. Then try Mars, or Voyager 1, which passed one full light-day from Earth on 18 November 2026.\n\nSource: NASA (Voyager 1 one light-day milestone). Voyager image: NASA/JPL-Caltech\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
    "tags": [
-    "Saturn",
-    "Saturn rings disappearing",
-    "ring rain",
-    "Cassini",
-    "NASA",
-    "space facts",
+    "speed of light",
+    "Voyager 1",
+    "light day",
+    "how fast is light",
+    "Andromeda",
+    "space",
     "cosmic plot twist"
    ],
-   "needsVoice": false
-  },
-  {
-   "uploadDay": "2026-12-28",
-   "id": "cliff",
-   "source": "/home/claude/v3/s/cliff/cliff-short.mp4",
-   "file": "cliff-short.mp4",
-   "title": "Jump Off This Cliff and You Fall for 12 MINUTES 😳 #shorts",
-   "publishAt": "2026-12-29T13:00:00+05:30",
-   "categoryId": 28,
-   "text": "Verona Rupes on Miranda, a small moon of Uranus, may be up to 20 km high. That's more than twice Mount Everest, with gravity so weak you'd barely move at first.\n\nSource: NASA APOD (Verona Rupes). Height is an estimate from Voyager 2 images\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
-   "tags": [
-    "Verona Rupes",
-    "Miranda",
-    "tallest cliff in solar system",
-    "Uranus moon",
-    "Voyager 2",
-    "space facts",
-    "cosmic plot twist"
-   ],
-   "needsVoice": false
-  },
-  {
+   "needsVoice": false,
    "uploadDay": "2026-12-29",
-   "id": "sunbh",
-   "source": "/home/claude/v3/s/sunbh/sunbh-short.mp4",
-   "file": "sunbh-short.mp4",
-   "title": "What If the Sun Became a Black Hole Right Now? ⚫ #shorts",
-   "publishAt": "2026-12-29T19:00:00+05:30",
-   "categoryId": 28,
-   "text": "For eight minutes, nothing. Then darkness. But Earth would NOT get sucked in: same mass, same gravity. The real problem would be the cold.\n\nSources: NASA (black hole myths); surface cooling figure is one published estimate\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
-   "tags": [
-    "what if the sun became a black hole",
-    "black hole",
-    "Sun",
-    "what if",
-    "physics",
-    "space facts",
-    "cosmic plot twist"
-   ],
-   "needsVoice": false
-  },
-  {
-   "uploadDay": "2026-12-29",
-   "id": "atlas",
-   "source": "/home/claude/v3/s/atlas/atlas-short.mp4",
-   "file": "atlas-short.mp4",
-   "title": "Something From Another Star Just Flew Past Us ☄️ #shorts",
    "publishAt": "2026-12-30T13:00:00+05:30",
-   "categoryId": 28,
-   "text": "3I/ATLAS is only the third interstellar object ever seen, after 'Oumuamua and Borisov. It was doing about 221,000 km/h when it was found in July 2025, and it's never coming back.\n\nSource: NASA (3I/ATLAS)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
-   "tags": [
-    "3I ATLAS",
-    "interstellar comet",
-    "Oumuamua",
-    "Borisov",
-    "interstellar object",
-    "space news",
-    "cosmic plot twist"
-   ],
-   "needsVoice": false
+   "format": "visual"
   },
   {
    "uploadDay": "2026-12-30",
-   "id": "rogue",
-   "source": "/home/claude/v3/s/rogue/rogue-short.mp4",
-   "file": "rogue-short.mp4",
-   "title": "There Are Trillions of Planets With NO Sun 🌑 #shorts",
-   "publishAt": "2026-12-30T19:00:00+05:30",
-   "categoryId": 28,
-   "text": "A 2023 NASA and Osaka University study suggests rogue planets could outnumber the stars in our galaxy about 20 to 1. In theory, some could hide a warm ocean under thick ice.\n\nSource: NASA Goddard / Osaka University (2023)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
-   "tags": [
-    "rogue planets",
-    "planet without a sun",
-    "exoplanets",
-    "microlensing",
-    "NASA",
-    "space facts",
-    "cosmic plot twist"
-   ],
-   "needsVoice": false
-  },
-  {
-   "uploadDay": "2026-12-30",
-   "id": "attractor",
-   "source": "/home/claude/v3/s/attractor/attractor-short.mp4",
-   "file": "attractor-short.mp4",
-   "title": "Something Is Pulling Our ENTIRE Galaxy 🌌 #shorts",
-   "publishAt": "2026-12-31T13:00:00+05:30",
-   "categoryId": 28,
-   "text": "The Milky Way is moving at about 2 million km/h, partly pulled toward the Great Attractor. Our own galaxy blocks the view, so astronomers had to look with radio waves and X-rays.\n\nSources: ICRAR / Parkes telescope (883 galaxies, 2016). Milky Way illustration: NASA/JPL-Caltech\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
-   "tags": [
-    "Great Attractor",
-    "Shapley Supercluster",
-    "Milky Way",
-    "universe",
-    "galaxies",
-    "space facts",
-    "cosmic plot twist"
-   ],
-   "needsVoice": false
-  },
-  {
-   "uploadDay": "2026-12-29",
    "id": "newyear",
    "source": "/home/claude/v3/s/newyear/newyear-short.mp4",
    "file": "newyear-short.mp4",
@@ -348,15 +343,436 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": true
+   "needsVoice": true,
+   "format": "narrated"
+  },
+  {
+   "id": "zoom",
+   "source": "/home/claude/v4/s/zoom/zoom-short.mp4",
+   "file": "zoom-short.mp4",
+   "title": "From You to the Edge of the Universe in 20 Seconds 🌌 #shorts",
+   "categoryId": 28,
+   "text": "One zoom out: you, Earth, the Moon, the solar system, the Milky Way, and everything we can see.\n\nSources: NASA; galaxy count is an estimate\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "zoom out universe",
+    "universe size",
+    "Milky Way",
+    "observable universe",
+    "scale of the universe",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-30",
+   "publishAt": "2026-12-30T19:00:00+05:30",
+   "format": "visual"
   },
   {
    "uploadDay": "2026-12-30",
+   "id": "cliff",
+   "source": "/home/claude/v3/s/cliff/cliff-short.mp4",
+   "file": "cliff-short.mp4",
+   "title": "Jump Off This Cliff and You Fall for 12 MINUTES 😳 #shorts",
+   "publishAt": "2026-12-31T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "Verona Rupes on Miranda, a small moon of Uranus, may be up to 20 km high. That's more than twice Mount Everest, with gravity so weak you'd barely move at first.\n\nSource: NASA APOD (Verona Rupes). Height is an estimate from Voyager 2 images\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "Verona Rupes",
+    "Miranda",
+    "tallest cliff in solar system",
+    "Uranus moon",
+    "Voyager 2",
+    "space facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "id": "aster",
+   "source": "/home/claude/v4/s/aster/aster-short.mp4",
+   "file": "aster-short.mp4",
+   "title": "Asteroids That Hit Us. One Is Coming Back ☄️ #shorts",
+   "categoryId": 28,
+   "text": "Chelyabinsk, Tunguska, the dinosaur killer, and Apophis, which passes closer than TV satellites on Friday, April 13, 2029. NASA says it will safely miss.\n\nSources: NASA, ESA\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "Apophis",
+    "asteroid size comparison",
+    "April 13 2029",
+    "dinosaur asteroid",
+    "Chelyabinsk",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-31",
+   "publishAt": "2026-12-31T21:30:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2026-12-31",
+   "id": "rings",
+   "source": "/home/claude/v3/s/rings/rings-short.mp4",
+   "file": "rings-short.mp4",
+   "title": "Saturn Is Losing Its Rings Right Now 🪐 #shorts",
+   "publishAt": "2027-01-01T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "Ring rain drains up to an Olympic pool of water every half hour. In the worst case, Saturn's rings could be gone in under 100 million years.\n\nSource: NASA Goddard (O'Donoghue et al. 2018)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "Saturn",
+    "Saturn rings disappearing",
+    "ring rain",
+    "Cassini",
+    "NASA",
+    "space facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "id": "sand",
+   "source": "/home/claude/v4/s/sand/sand-short.mp4",
+   "file": "sand-short.mp4",
+   "title": "If Earth Was a Grain of Sand, How Big Is the Universe? ⏳ #shorts",
+   "categoryId": 28,
+   "text": "At that scale the Sun is a small plum, the nearest star is about 1,576 km away, and the universe is still 3.6 light-years wide.\n\nWorked out from NASA distances with Earth shrunk to 0.5 mm\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "grain of sand",
+    "scale of the universe",
+    "how big is the universe",
+    "Milky Way",
+    "nearest star",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2026-12-31",
+   "publishAt": "2027-01-01T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "id": "shrink",
+   "source": "/home/claude/v4/s/shrink/shrink-short.mp4",
+   "file": "shrink-short.mp4",
+   "title": "How Small to Become a Black Hole? ⚫ #shorts",
+   "categoryId": 28,
+   "text": "Earth would be a marble. The Sun would be a small town. All 8 billion of us together? About one proton.\n\nSchwarzschild radius worked out from NASA masses; humanity taken as about 500 billion kg\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "black hole",
+    "Schwarzschild radius",
+    "Earth black hole",
+    "what if",
+    "physics",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-01",
+   "publishAt": "2027-01-01T21:30:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2027-01-01",
+   "id": "mercury",
+   "source": "/home/claude/v3/s/mercury/mercury-short.mp4",
+   "file": "mercury-short.mp4",
+   "title": "The Planet Where the Sun Rises TWICE 🌅 #shorts",
+   "publishAt": "2027-01-02T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "On parts of Mercury the Sun rises, stops, goes backwards, sets, and rises again. One full day there lasts 176 Earth days, and there's ice in craters that never see sunlight.\n\nSource: NASA (Mercury facts, MESSENGER)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "Mercury",
+    "double sunrise",
+    "Mercury facts",
+    "MESSENGER",
+    "solar system",
+    "space facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "id": "drop",
+   "source": "/home/claude/v4/s/drop/drop-short.mp4",
+   "file": "drop-short.mp4",
+   "title": "Same Ball, Different Planets. Watch the Moon 🌕 #shorts",
+   "categoryId": 28,
+   "text": "A 500 meter drop with no air, in real time, on a neutron star, the Sun, Jupiter, Earth, Mars and the Moon.\n\nWorked out from NASA surface gravity data\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "gravity comparison",
+    "planet gravity",
+    "falling simulation",
+    "neutron star",
+    "physics",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-01",
+   "publishAt": "2027-01-02T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "id": "sundeath",
+   "source": "/home/claude/v4/s/sundeath/sundeath-short.mp4",
+   "file": "sundeath-short.mp4",
+   "title": "Your View for the Next 8 Billion Years ☀️ #shorts",
+   "categoryId": 28,
+   "text": "The oceans go first. Then the Sun swells up 250 times wider and probably swallows Earth.\n\nSource: Schroder & Smith 2008; dates are model estimates\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "death of the sun",
+    "future of earth",
+    "red giant",
+    "time lapse of the future",
+    "white dwarf",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-02",
+   "publishAt": "2027-01-02T21:30:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2027-01-02",
+   "id": "atlas",
+   "source": "/home/claude/v3/s/atlas/atlas-short.mp4",
+   "file": "atlas-short.mp4",
+   "title": "Something From Another Star Just Flew Past Us ☄️ #shorts",
+   "publishAt": "2027-01-03T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "3I/ATLAS is only the third interstellar object ever seen, after 'Oumuamua and Borisov. It was doing about 221,000 km/h when it was found in July 2025, and it's never coming back.\n\nSource: NASA (3I/ATLAS)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "3I ATLAS",
+    "interstellar comet",
+    "Oumuamua",
+    "Borisov",
+    "interstellar object",
+    "space news",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "id": "spin",
+   "source": "/home/claude/v4/s/spin/spin-short.mp4",
+   "file": "spin-short.mp4",
+   "title": "How Fast Every Planet Spins (Then This Star Shows Up) 🌀 #shorts",
+   "categoryId": 28,
+   "text": "One second here is 10 hours in real life. Then meet a pulsar that spins 716 times every second.\n\nSources: NASA; PSR J1748-2446ad (Hessels et al. 2006)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "planet rotation",
+    "how fast do planets spin",
+    "pulsar",
+    "Jupiter",
+    "neutron star",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-02",
+   "publishAt": "2027-01-03T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "id": "between",
+   "source": "/home/claude/v4/s/between/between-short.mp4",
+   "file": "between-short.mp4",
+   "title": "Do ALL the Planets Fit Between Earth and the Moon? 🤔 #shorts",
+   "categoryId": 28,
+   "text": "Almost. At the Moon's average distance they miss by about 3,700 km. At its farthest, they all fit.\n\nWorked out surface to surface from NASA mean diameters\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "planets between earth and moon",
+    "distance to moon",
+    "planet sizes",
+    "Jupiter",
+    "space facts",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-03",
+   "publishAt": "2027-01-03T21:30:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2027-01-03",
+   "id": "neutrino",
+   "source": "/home/claude/v3/s/neutrino/neutrino-short.mp4",
+   "file": "neutrino-short.mp4",
+   "title": "100 Trillion Things Just Went Through You 👻 #shorts",
+   "publishAt": "2027-01-04T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "Neutrinos are ghost particles, mostly from the Sun. About 100 trillion pass through your body every second. Catching one takes a cubic kilometer of ice at the South Pole.\n\nSources: IceCube Neutrino Observatory, Fermilab\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "neutrinos",
+    "ghost particles",
+    "IceCube",
+    "particle physics",
+    "South Pole",
+    "science facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "id": "hot",
+   "source": "/home/claude/v4/s/hot/hot-short.mp4",
+   "file": "hot-short.mp4",
+   "title": "How Hot Can It Get? The Last One Is on Earth 🔥 #shorts",
+   "categoryId": 28,
+   "text": "From absolute zero to 5.5 trillion degrees, the hottest temperature ever made, at CERN in Switzerland.\n\nSources: WMO records, NASA, CERN ALICE (2012)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "hottest thing in the universe",
+    "temperature comparison",
+    "CERN",
+    "Sun core",
+    "absolute zero",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-03",
+   "publishAt": "2027-01-04T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "id": "music",
+   "source": "/home/claude/v4/s/music/music-short.mp4",
+   "file": "music-short.mp4",
+   "title": "These 7 Planets Make Music 🎵 #shorts",
+   "categoryId": 28,
+   "text": "The TRAPPIST-1 planets orbit in a rhythm of 24:15:9:6:4:3:2. Give each one a note, and wait until they all line up.\n\nSource: NASA / Luger et al. 2017. Notes are ours, the rhythm is real\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "TRAPPIST-1",
+    "planets music",
+    "orbital resonance",
+    "polyrhythm",
+    "satisfying",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-04",
+   "publishAt": "2027-01-04T21:30:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2027-01-04",
+   "id": "venus",
+   "source": "/home/claude/v3/s/venus/venus-short.mp4",
+   "file": "venus-short.mp4",
+   "title": "A Day Here Is Longer Than a YEAR 🤯 #shorts",
+   "publishAt": "2027-01-05T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "Venus takes 243 Earth days to spin once, but only 225 to go around the Sun. It also spins backwards, and nobody knows for sure why.\n\nSource: NASA Venus facts\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "Venus",
+    "day longer than year",
+    "Venus facts",
+    "planet facts",
+    "solar system",
+    "space facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "id": "sunsets",
+   "source": "/home/claude/v4/s/sunsets/sunsets-short.mp4",
+   "file": "sunsets-short.mp4",
+   "title": "The Same Sunset on 9 Different Worlds 🌅 #shorts",
+   "categoryId": 28,
+   "text": "Mars has blue sunsets. On Pluto the Sun is just a bright star. And on KELT-9b, the star looks about 70 times wider than our Sun.\n\nStar sizes in the sky worked out from NASA data; sky colours are artist's impressions\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "sunset on mars",
+    "sunset on other planets",
+    "KELT-9b",
+    "TRAPPIST-1",
+    "Pluto",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-04",
+   "publishAt": "2027-01-05T19:00:00+05:30",
+   "format": "visual"
+  },
+  {
+   "id": "plane",
+   "source": "/home/claude/v4/s/plane/plane-short.mp4",
+   "file": "plane-short.mp4",
+   "title": "Flying a Plane Around the Biggest Things in Space ✈️ #shorts",
+   "categoryId": 28,
+   "text": "Around the Moon: 12 hours. Around the Sun: 7 months. Around TON 618: about 94,000 years.\n\nWorked out at 900 km/h without stopping; star and black hole sizes are published estimates\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are simulations and illustrations.\n\n#space #science #shorts",
+   "tags": [
+    "size comparison",
+    "TON 618",
+    "how big is the sun",
+    "Betelgeuse",
+    "what if",
+    "space",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "uploadDay": "2027-01-05",
+   "publishAt": "2027-01-05T21:30:00+05:30",
+   "format": "visual"
+  },
+  {
+   "uploadDay": "2027-01-05",
+   "id": "rogue",
+   "source": "/home/claude/v3/s/rogue/rogue-short.mp4",
+   "file": "rogue-short.mp4",
+   "title": "There Are Trillions of Planets With NO Sun 🌑 #shorts",
+   "publishAt": "2027-01-06T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "A 2023 NASA and Osaka University study suggests rogue planets could outnumber the stars in our galaxy about 20 to 1. In theory, some could hide a warm ocean under thick ice.\n\nSource: NASA Goddard / Osaka University (2023)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "rogue planets",
+    "planet without a sun",
+    "exoplanets",
+    "microlensing",
+    "NASA",
+    "space facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "uploadDay": "2027-01-05",
+   "id": "sunbh",
+   "source": "/home/claude/v3/s/sunbh/sunbh-short.mp4",
+   "file": "sunbh-short.mp4",
+   "title": "What If the Sun Became a Black Hole Right Now? ⚫ #shorts",
+   "publishAt": "2027-01-06T19:00:00+05:30",
+   "categoryId": 28,
+   "text": "For eight minutes, nothing. Then darkness. But Earth would NOT get sucked in: same mass, same gravity. The real problem would be the cold.\n\nSources: NASA (black hole myths); surface cooling figure is one published estimate\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "what if the sun became a black hole",
+    "black hole",
+    "Sun",
+    "what if",
+    "physics",
+    "space facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "uploadDay": "2027-01-06",
    "id": "europa",
    "source": "/home/claude/v3/s/europa/europa-short.mp4",
    "file": "europa-short.mp4",
    "title": "This Tiny Moon Has 2X More Water Than Earth 🌊 #shorts",
-   "publishAt": "2027-01-01T13:00:00+05:30",
+   "publishAt": "2027-01-06T21:30:00+05:30",
    "categoryId": 28,
    "text": "Jupiter's moon Europa is thought to hide a salty ocean under kilometers of ice. NASA's Europa Clipper gets there in 2030 for almost 50 flybys.\n\nSource: NASA (Europa Clipper)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -368,15 +784,37 @@
     "NASA",
     "cosmic plot twist"
    ],
-   "needsVoice": true
+   "needsVoice": true,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-31",
+   "uploadDay": "2027-01-06",
+   "id": "attractor",
+   "source": "/home/claude/v3/s/attractor/attractor-short.mp4",
+   "file": "attractor-short.mp4",
+   "title": "Something Is Pulling Our ENTIRE Galaxy 🌌 #shorts",
+   "publishAt": "2027-01-07T13:00:00+05:30",
+   "categoryId": 28,
+   "text": "The Milky Way is moving at about 2 million km/h, partly pulled toward the Great Attractor. Our own galaxy blocks the view, so astronomers had to look with radio waves and X-rays.\n\nSources: ICRAR / Parkes telescope (883 galaxies, 2016). Milky Way illustration: NASA/JPL-Caltech\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
+   "tags": [
+    "Great Attractor",
+    "Shapley Supercluster",
+    "Milky Way",
+    "universe",
+    "galaxies",
+    "space facts",
+    "cosmic plot twist"
+   ],
+   "needsVoice": false,
+   "format": "narrated"
+  },
+  {
+   "uploadDay": "2027-01-06",
    "id": "kelt",
    "source": "/home/claude/v3/s/kelt/kelt-short.mp4",
    "file": "kelt-short.mp4",
    "title": "This PLANET Is Hotter Than Most Stars 🔥 #shorts",
-   "publishAt": "2027-01-01T19:00:00+05:30",
+   "publishAt": "2027-01-07T19:00:00+05:30",
    "categoryId": 28,
    "text": "KELT-9b's day side reaches about 4,300°C, hot enough that iron is a gas in its air. Most stars are small red dwarfs, and they're cooler than that.\n\nSources: Gaudi et al. 2017, Hoeijmakers et al. 2018 (iron and titanium)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -388,15 +826,16 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": true
+   "needsVoice": true,
+   "format": "narrated"
   },
   {
-   "uploadDay": "2026-12-31",
+   "uploadDay": "2027-01-07",
    "id": "cold",
    "source": "/home/claude/v3/s/cold/cold-short.mp4",
    "file": "cold-short.mp4",
    "title": "The Coldest Place in the Universe Is... on Earth? 🥶 #shorts",
-   "publishAt": "2027-01-02T13:00:00+05:30",
+   "publishAt": "2027-01-08T13:00:00+05:30",
    "categoryId": 28,
    "text": "The Boomerang Nebula sits at about -272°C, colder than empty space. But in 2021 a lab in Bremen, Germany cooled atoms to 38 trillionths of a degree above absolute zero.\n\nSources: ALMA/NRAO (Boomerang Nebula), Deppner et al. 2021 (Bremen drop tower)\nPlanet textures: NASA / Planet Pixel Emporium. Visuals are illustrations unless labeled.\n\n#space #science #shorts",
    "tags": [
@@ -408,7 +847,8 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": true
+   "needsVoice": true,
+   "format": "narrated"
   }
  ]
 }
