@@ -124,7 +124,9 @@
    "uploadDay": "2026-12-25",
    "publishAt": "2026-12-25T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "youtubeId": "_GrG_5mSPec",
+   "uploaded": "2026-12-25"
   },
   {
    "uploadDay": "2026-12-25",
@@ -145,7 +147,9 @@
     "cosmic plot twist"
    ],
    "needsVoice": false,
-   "format": "narrated"
+   "format": "narrated",
+   "youtubeId": "QiYgFZxK9bU",
+   "uploaded": "2026-12-25"
   },
   {
    "id": "race",
@@ -877,6 +881,29 @@
    ],
    "needsVoice": true,
    "format": "narrated"
+  }
+ ],
+ "viewsLog": [
+  {
+   "at": "2026-12-25T13:41+05:30",
+   "scary (narrated 47s)": [
+    843,
+    "24h"
+   ],
+   "size (visual 1:20)": [
+    246,
+    "24h"
+   ],
+   "approach (visual 1:20)": [
+    294,
+    "48h"
+   ],
+   "bh story parts 1-4": [
+    24,
+    6,
+    16,
+    12
+   ]
   }
  ]
 }
