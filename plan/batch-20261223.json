@@ -171,7 +171,9 @@
    "uploadDay": "2026-12-26",
    "publishAt": "2026-12-26T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "youtubeId": "JrcdPgVJJ_s",
+   "uploaded": "2026-12-26"
   },
   {
    "uploadDay": "2026-12-26",
@@ -192,7 +194,9 @@
     "cosmic plot twist"
    ],
    "needsVoice": false,
-   "format": "narrated"
+   "format": "narrated",
+   "youtubeId": "bDhhzqPyKE4",
+   "uploaded": "2026-12-26"
   },
   {
    "id": "swap",
@@ -904,6 +908,22 @@
     16,
     12
    ]
+  },
+  {
+   "at": "2026-12-26T13:41+05:30",
+   "note": "views at 16.2 h old",
+   "narrated": {
+    "1mgR6X5JxLU": 958,
+    "scary": 838,
+    "drive": 802,
+    "moon leaving": 797,
+    "steak": 734
+   },
+   "visual": {
+    "fit": 248,
+    "size": 226,
+    "approach": 101
+   }
   }
  ]
 }
