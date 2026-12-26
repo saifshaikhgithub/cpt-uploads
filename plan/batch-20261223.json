@@ -218,7 +218,8 @@
    "uploadDay": "2026-12-27",
    "publishAt": "2026-12-27T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq"
   },
   {
    "uploadDay": "2026-12-27",
@@ -261,7 +262,8 @@
    "uploadDay": "2026-12-28",
    "publishAt": "2026-12-28T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq"
   },
   {
    "uploadDay": "2026-12-28",
@@ -304,7 +306,8 @@
    "uploadDay": "2026-12-29",
    "publishAt": "2026-12-29T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq"
   },
   {
    "uploadDay": "2026-12-29",
@@ -347,7 +350,8 @@
    "uploadDay": "2026-12-29",
    "publishAt": "2026-12-30T13:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq"
   },
   {
    "uploadDay": "2026-12-30",
@@ -367,8 +371,9 @@
     "space facts",
     "cosmic plot twist"
    ],
-   "needsVoice": true,
-   "format": "narrated"
+   "needsVoice": false,
+   "format": "narrated",
+   "voiced": "2026-12-26 via vidIQ"
   },
   {
    "id": "zoom",
@@ -390,7 +395,9 @@
    "uploadDay": "2026-12-30",
    "publishAt": "2026-12-30T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "uploadDay": "2026-12-30",
@@ -433,7 +440,9 @@
    "uploadDay": "2026-12-31",
    "publishAt": "2026-12-31T21:30:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "uploadDay": "2026-12-31",
@@ -476,7 +485,9 @@
    "uploadDay": "2026-12-31",
    "publishAt": "2027-01-01T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "id": "shrink",
@@ -498,7 +509,9 @@
    "uploadDay": "2027-01-01",
    "publishAt": "2027-01-01T21:30:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "uploadDay": "2027-01-01",
@@ -541,7 +554,9 @@
    "uploadDay": "2027-01-01",
    "publishAt": "2027-01-02T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "id": "sundeath",
@@ -563,7 +578,9 @@
    "uploadDay": "2027-01-02",
    "publishAt": "2027-01-02T21:30:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "uploadDay": "2027-01-02",
@@ -606,7 +623,9 @@
    "uploadDay": "2027-01-02",
    "publishAt": "2027-01-03T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "id": "between",
@@ -628,7 +647,9 @@
    "uploadDay": "2027-01-03",
    "publishAt": "2027-01-03T21:30:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "uploadDay": "2027-01-03",
@@ -671,7 +692,9 @@
    "uploadDay": "2027-01-03",
    "publishAt": "2027-01-04T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "id": "music",
@@ -736,7 +759,9 @@
    "uploadDay": "2027-01-04",
    "publishAt": "2027-01-05T19:00:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "id": "plane",
@@ -758,7 +783,9 @@
    "uploadDay": "2027-01-05",
    "publishAt": "2027-01-05T21:30:00+05:30",
    "format": "visual",
-   "lengthTarget": "~1:20"
+   "lengthTarget": "~1:20",
+   "voice": "vidiq",
+   "voiceScript": "to write in v4/narr.json"
   },
   {
    "uploadDay": "2027-01-05",
@@ -925,5 +952,6 @@
     "approach": 101
    }
   }
- ]
+ ],
+ "voiceStep": "From 26 Dec narrated Shorts beat silent ones about 3 to 1 at the same age, so visual Shorts get a Laura voice before upload. vidIQ has the same voice (voiceId FGY2WhTYpPnrIDTdsKH5) and uses the free daily credits, about 1 credit per 41 characters. Steps for a Short with voice=vidiq: 1) vidiq_daily_credits_claim. 2) vidiq_voiceover_generate with scriptLines from /home/claude/v4/narr.json[id] (quoteOnly first). 3) save the line audioUrls in order to a json list, run python3 /home/claude/v4/narr.py <id> <urls.json>. 4) upload /home/claude/v4/L/<id>/<id>-voice.mp4 instead of source. If credits don't cover it, upload the silent source. For the narrated v3 ones that need voice (europa, kelt, cold): voice their lines the same way, then python3 /home/claude/v3/impvo.py <id> <urls.json> and python3 /home/claude/v3/mk.py <id> render. vidIQ credits renew by 150 on 1 Jan 2027."
 }
