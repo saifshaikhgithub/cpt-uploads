@@ -3,10 +3,13 @@
 Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
 
 ## New: 20 trailer-style Shorts (asked for on 28 Dec)
-- Same look, voice and editing as the Sun-to-black-hole trailer cut, but 1:04 long (Saif asked for at least 1 minute on 29 Dec): non-stop camera, plot-twist freeze, perfect loop, sound on the beat.
-- They take the evening slots first, from 29 Dec to 8 Jan. The older narrated Shorts keep the 1 PM slot. The older 1:20 visual ones moved to 9 to 14 Jan.
-- Voice is local and free, so they need no credits.
-- Source code: `cpt-studio/v7`. The older "What If the Sun Became a Black Hole" Short is now on 13 Jan. Saif can still swap it for the trailer cut.
+- Same look, voice and editing as the Sun-to-black-hole trailer cut, but 1:04 long, because Saif asked for at least 1 minute on 29 Dec.
+- They go out first, three a day (1 PM, 7 PM, 9:30 PM), from 29 Dec to 5 Jan.
+- Voice is local and free, so they need no credits. Source code: `cpt-studio/v7`.
+
+## Every Short is now 1 minute or longer
+- The older narrated Shorts were 35 to 47 seconds. Each gets four or so new lines and new shots (`v3/bookx.py`), and goes out between 6 and 13 Jan. The New Year one is done first, for 31 Dec.
+- The older "What If the Sun Became a Black Hole" Short is on 13 Jan. Saif can still swap it for the trailer cut.
 
 ## Voice
 - Nothing is needed from Saif. vidIQ has the same Laura voice as ElevenLabs, paid with the free daily credits (20 a day, about 14 per Short, plus 150 more on 1 Jan).
@@ -52,54 +55,54 @@ Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Tue 29 Dec, 1:00 PM | What If You Fell Into Jupiter? 🪐 | Narrated | [Uploaded](https://www.youtube.com/watch?v=27kaLBvDy9g) |
 | Tue 29 Dec, 7:00 PM | They Survived the Asteroid. You Saw One Today 🦖 | NEW trailer style, voice | Uploads 29 Dec |
 | Tue 29 Dec, 9:30 PM | Ten Minutes Home 🔑 Part 5: He Has My Key | Story | [Uploaded](https://www.youtube.com/watch?v=sb4AUuvsdAg) |
-| Wed 30 Dec, 9:00 AM | This Moon Has 400 Active Volcanoes 🌋 | Narrated | Uploads 29 Dec |
-| Wed 30 Dec, 1:00 PM | Jump Off This Cliff and You Fall for 12 MINUTES 😳 | Narrated | Uploads 29 Dec |
-| Wed 30 Dec, 7:00 PM | What If the Moon Fell to Earth? 🌕 | NEW trailer style, voice | Uploads 30 Dec |
+| Wed 30 Dec, 1:00 PM | What If the Moon Fell to Earth? 🌕 | NEW trailer style, voice | Uploads 29 Dec |
+| Wed 30 Dec, 7:00 PM | What If Earth Suddenly Stopped Spinning? 🌍 | NEW trailer style, voice | Uploads 29 Dec |
 | Wed 30 Dec, 9:30 PM | Ten Minutes Home 🔑 Part 6: The Key Comes Home | Story | [Uploaded](https://www.youtube.com/watch?v=9_48CnrzAfA) |
-| Thu 31 Dec, 1:00 PM | What If Earth Suddenly Stopped Spinning? 🌍 | NEW trailer style, voice | Uploads 30 Dec |
-| Thu 31 Dec, 7:00 PM | You're 7 Billion Kilometers From Last New Year 🎆 | Narrated | Uploads 30 Dec |
-| Thu 31 Dec, 9:30 PM | Your Gold Ring Came From a Dead Star 💍 | NEW trailer style, voice | Uploads 31 Dec |
-| Fri 1 Jan, 1:00 PM | Saturn Is Losing Its Rings Right Now 🪐 | Narrated | Uploads 31 Dec |
-| Fri 1 Jan, 7:00 PM | What If ALL the Ice on Earth Melted? 🌊 | NEW trailer style, voice | Uploads 31 Dec |
-| Fri 1 Jan, 9:30 PM | Neptune Might Be Raining DIAMONDS Right Now 💎 | NEW trailer style, voice | Uploads 1 Jan |
-| Sat 2 Jan, 1:00 PM | The Planet Where the Sun Rises TWICE 🌅 | Narrated | Uploads 1 Jan |
-| Sat 2 Jan, 7:00 PM | When This Star Explodes, You'll See It at NOON 💥 | NEW trailer style, voice | Uploads 1 Jan |
-| Sat 2 Jan, 9:30 PM | What If You Fell Through the ENTIRE Earth? 🕳️ | NEW trailer style, voice | Uploads 2 Jan |
-| Sun 3 Jan, 1:00 PM | Something From Another Star Just Flew Past Us ☄️ | Narrated | Uploads 2 Jan |
-| Sun 3 Jan, 7:00 PM | The Solar Storm That Missed Earth by ONE WEEK ☀️ | NEW trailer style, voice | Uploads 2 Jan |
-| Sun 3 Jan, 9:30 PM | A Black Hole Turned a Star Into SPAGHETTI 🍝 | NEW trailer style, voice | Uploads 3 Jan |
-| Mon 4 Jan, 1:00 PM | 100 Trillion Things Just Went Through You 👻 | Narrated | Uploads 3 Jan |
-| Mon 4 Jan, 7:00 PM | The Universe Could DELETE Itself Without Warning 🫧 | NEW trailer style, voice | Uploads 3 Jan |
-| Mon 4 Jan, 9:30 PM | 7 Earth-Size Planets Around ONE Tiny Star... and They're REAL 🔴 | NEW trailer style, voice | Uploads 4 Jan |
-| Tue 5 Jan, 1:00 PM | A Day Here Is Longer Than a YEAR 🤯 | Narrated | Uploads 4 Jan |
-| Tue 5 Jan, 7:00 PM | Earth's Shield Has FLIPPED 183 Times. Humans Saw the Last One 🧭 | NEW trailer style, voice | Uploads 4 Jan |
-| Tue 5 Jan, 9:30 PM | Two Black Holes Crashed. The Wave Went Through YOU 🌊 | NEW trailer style, voice | Uploads 5 Jan |
-| Wed 6 Jan, 1:00 PM | There Are Trillions of Planets With NO Sun 🌑 | Narrated | Uploads 5 Jan |
-| Wed 6 Jan, 7:00 PM | Earth Froze SOLID for 50 Million Years ❄️ | NEW trailer style, voice | Uploads 5 Jan |
-| Wed 6 Jan, 9:30 PM | This Blue Planet Rains GLASS Sideways 💙 | NEW trailer style, voice | Uploads 6 Jan |
-| Thu 7 Jan, 1:00 PM | Something Is Pulling Our ENTIRE Galaxy 🌌 | Narrated | Uploads 6 Jan |
-| Thu 7 Jan, 7:00 PM | A Star Cracked Across the Galaxy... and We FELT It 🧲 | NEW trailer style, voice | Uploads 6 Jan |
-| Thu 7 Jan, 9:30 PM | Saturn Has a SIX-SIDED Storm. Nobody Drew It 🪐 | NEW trailer style, voice | Uploads 7 Jan |
-| Fri 8 Jan, 1:00 PM | This Tiny Moon Has 2X More Water Than Earth 🌊 | Narrated, voice coming | Uploads 7 Jan |
-| Fri 8 Jan, 7:00 PM | A Star Is Flying Straight at Us Right Now ⭐ | NEW trailer style, voice | Uploads 7 Jan |
-| Fri 8 Jan, 9:30 PM | This Star Got KICKED OUT of Our Galaxy 💫 | NEW trailer style, voice | Uploads 8 Jan |
-| Sat 9 Jan, 1:00 PM | This PLANET Is Hotter Than Most Stars 🔥 | Narrated, voice coming | Uploads 8 Jan |
-| Sat 9 Jan, 7:00 PM | The Coldest Place in the Universe Is... on Earth? 🥶 | Narrated, voice coming | Uploads 8 Jan |
-| Sat 9 Jan, 9:30 PM | The Day the Moon Was Born 💥 | 1:20 visual, voice coming | Uploads 9 Jan |
-| Sun 10 Jan, 1:00 PM | The Speed of Light Is Painfully SLOW 🐌 | 1:20 visual, voice coming | Uploads 9 Jan |
-| Sun 10 Jan, 7:00 PM | These Planets Make MUSIC 🎵 Wait for the End | 1:20 visual, no voice | Uploads 9 Jan |
-| Sun 10 Jan, 9:30 PM | Zoom Out to the Edge of the Universe, Then Go INSIDE You 🌌 | 1:20 visual, voice coming | Uploads 10 Jan |
-| Mon 11 Jan, 1:00 PM | How Big Do Space Rocks Get? One Is Coming Back ☄️ | 1:20 visual, voice coming | Uploads 10 Jan |
+| Thu 31 Dec, 1:00 PM | Your Gold Ring Came From a Dead Star 💍 | NEW trailer style, voice | Uploads 30 Dec |
+| Thu 31 Dec, 7:00 PM | You're 7 Billion Kilometers From Last New Year 🎆 | Narrated, being made longer | Uploads 30 Dec |
+| Thu 31 Dec, 9:30 PM | What If ALL the Ice on Earth Melted? 🌊 | NEW trailer style, voice | Uploads 30 Dec |
+| Fri 1 Jan, 1:00 PM | What If You Fell Through the ENTIRE Earth? 🕳️ | NEW trailer style, voice | Uploads 31 Dec |
+| Fri 1 Jan, 7:00 PM | Neptune Might Be Raining DIAMONDS Right Now 💎 | NEW trailer style, voice | Uploads 31 Dec |
+| Fri 1 Jan, 9:30 PM | When This Star Explodes, You'll See It at NOON 💥 | NEW trailer style, voice | Uploads 31 Dec |
+| Sat 2 Jan, 1:00 PM | The Solar Storm That Missed Earth by ONE WEEK ☀️ | NEW trailer style, voice | Uploads 1 Jan |
+| Sat 2 Jan, 7:00 PM | A Black Hole Turned a Star Into SPAGHETTI 🍝 | NEW trailer style, voice | Uploads 1 Jan |
+| Sat 2 Jan, 9:30 PM | The Universe Could DELETE Itself Without Warning 🫧 | NEW trailer style, voice | Uploads 1 Jan |
+| Sun 3 Jan, 1:00 PM | 7 Earth-Size Planets Around ONE Tiny Star... and They're REAL 🔴 | NEW trailer style, voice | Uploads 2 Jan |
+| Sun 3 Jan, 7:00 PM | Earth's Shield Has FLIPPED 183 Times. Humans Saw the Last One 🧭 | NEW trailer style, voice | Uploads 2 Jan |
+| Sun 3 Jan, 9:30 PM | Two Black Holes Crashed. The Wave Went Through YOU 🌊 | NEW trailer style, voice | Uploads 2 Jan |
+| Mon 4 Jan, 1:00 PM | Earth Froze SOLID for 50 Million Years ❄️ | NEW trailer style, voice | Uploads 3 Jan |
+| Mon 4 Jan, 7:00 PM | This Blue Planet Rains GLASS Sideways 💙 | NEW trailer style, voice | Uploads 3 Jan |
+| Mon 4 Jan, 9:30 PM | A Star Cracked Across the Galaxy... and We FELT It 🧲 | NEW trailer style, voice | Uploads 3 Jan |
+| Tue 5 Jan, 1:00 PM | Saturn Has a SIX-SIDED Storm. Nobody Drew It 🪐 | NEW trailer style, voice | Uploads 4 Jan |
+| Tue 5 Jan, 7:00 PM | A Star Is Flying Straight at Us Right Now ⭐ | NEW trailer style, voice | Uploads 4 Jan |
+| Tue 5 Jan, 9:30 PM | This Star Got KICKED OUT of Our Galaxy 💫 | NEW trailer style, voice | Uploads 4 Jan |
+| Wed 6 Jan, 1:00 PM | This Moon Has 400 Active Volcanoes 🌋 | Narrated, being made longer | Uploads 5 Jan |
+| Wed 6 Jan, 7:00 PM | The Day the Moon Was Born 💥 | 1:20 visual, voice coming | Uploads 5 Jan |
+| Wed 6 Jan, 9:30 PM | Jump Off This Cliff and You Fall for 12 MINUTES 😳 | Narrated, being made longer | Uploads 5 Jan |
+| Thu 7 Jan, 1:00 PM | Saturn Is Losing Its Rings Right Now 🪐 | Narrated, being made longer | Uploads 6 Jan |
+| Thu 7 Jan, 7:00 PM | The Speed of Light Is Painfully SLOW 🐌 | 1:20 visual, voice coming | Uploads 6 Jan |
+| Thu 7 Jan, 9:30 PM | The Planet Where the Sun Rises TWICE 🌅 | Narrated, being made longer | Uploads 6 Jan |
+| Fri 8 Jan, 1:00 PM | Something From Another Star Just Flew Past Us ☄️ | Narrated, being made longer | Uploads 7 Jan |
+| Fri 8 Jan, 7:00 PM | These Planets Make MUSIC 🎵 Wait for the End | 1:20 visual, no voice | Uploads 7 Jan |
+| Fri 8 Jan, 9:30 PM | 100 Trillion Things Just Went Through You 👻 | Narrated, being made longer | Uploads 7 Jan |
+| Sat 9 Jan, 1:00 PM | A Day Here Is Longer Than a YEAR 🤯 | Narrated, being made longer | Uploads 8 Jan |
+| Sat 9 Jan, 7:00 PM | Zoom Out to the Edge of the Universe, Then Go INSIDE You 🌌 | 1:20 visual, voice coming | Uploads 8 Jan |
+| Sat 9 Jan, 9:30 PM | There Are Trillions of Planets With NO Sun 🌑 | Narrated, being made longer | Uploads 8 Jan |
+| Sun 10 Jan, 1:00 PM | Something Is Pulling Our ENTIRE Galaxy 🌌 | Narrated, being made longer | Uploads 9 Jan |
+| Sun 10 Jan, 7:00 PM | How Big Do Space Rocks Get? One Is Coming Back ☄️ | 1:20 visual, voice coming | Uploads 9 Jan |
+| Sun 10 Jan, 9:30 PM | This Tiny Moon Has 2X More Water Than Earth 🌊 | Narrated, being made longer, voice coming | Uploads 9 Jan |
+| Mon 11 Jan, 1:00 PM | This PLANET Is Hotter Than Most Stars 🔥 | Narrated, being made longer, voice coming | Uploads 10 Jan |
 | Mon 11 Jan, 7:00 PM | How Small to Become a Black Hole? ⚫ | 1:20 visual, voice coming | Uploads 10 Jan |
-| Mon 11 Jan, 9:30 PM | If Earth Was a Grain of Sand, How Big Is the Universe? ⏳ | 1:20 visual, voice coming | Uploads 11 Jan |
-| Tue 12 Jan, 1:00 PM | Same Ball Dropped on 8 Worlds. The Last One Takes a MINUTE 🪨 | 1:20 visual, voice coming | Uploads 11 Jan |
-| Tue 12 Jan, 7:00 PM | Your View for the Next 8 Billion Years ☀️ | 1:20 visual, voice coming | Uploads 11 Jan |
-| Tue 12 Jan, 9:30 PM | How Fast Every Planet Spins (Then This Star Shows Up) 🌀 | 1:20 visual, voice coming | Uploads 12 Jan |
-| Wed 13 Jan, 1:00 PM | Do ALL the Planets Fit Between Earth and the Moon? 🤔 | 1:20 visual, voice coming | Uploads 12 Jan |
-| Wed 13 Jan, 7:00 PM | How Hot Can It Get? The Last One Is on Earth 🔥 | 1:20 visual, voice coming | Uploads 12 Jan |
-| Wed 13 Jan, 9:30 PM | What If the Sun Became a Black Hole Right Now? ⚫ | Narrated | Uploads 13 Jan |
-| Thu 14 Jan, 1:00 PM | The Same Sunset on 16 Different Worlds 🌅 | 1:20 visual, voice coming | Uploads 13 Jan |
-| Thu 14 Jan, 7:00 PM | Flying a Plane Around the Biggest Things in Space ✈️ | 1:20 visual, voice coming | Uploads 13 Jan |
+| Mon 11 Jan, 9:30 PM | If Earth Was a Grain of Sand, How Big Is the Universe? ⏳ | 1:20 visual, voice coming | Uploads 10 Jan |
+| Tue 12 Jan, 1:00 PM | The Coldest Place in the Universe Is... on Earth? 🥶 | Narrated, being made longer, voice coming | Uploads 11 Jan |
+| Tue 12 Jan, 7:00 PM | Same Ball Dropped on 8 Worlds. The Last One Takes a MINUTE 🪨 | 1:20 visual, voice coming | Uploads 11 Jan |
+| Tue 12 Jan, 9:30 PM | Your View for the Next 8 Billion Years ☀️ | 1:20 visual, voice coming | Uploads 11 Jan |
+| Wed 13 Jan, 1:00 PM | What If the Sun Became a Black Hole Right Now? ⚫ | Narrated, being made longer | Uploads 12 Jan |
+| Wed 13 Jan, 7:00 PM | How Fast Every Planet Spins (Then This Star Shows Up) 🌀 | 1:20 visual, voice coming | Uploads 12 Jan |
+| Wed 13 Jan, 9:30 PM | Do ALL the Planets Fit Between Earth and the Moon? 🤔 | 1:20 visual, voice coming | Uploads 12 Jan |
+| Thu 14 Jan, 1:00 PM | How Hot Can It Get? The Last One Is on Earth 🔥 | 1:20 visual, voice coming | Uploads 13 Jan |
+| Thu 14 Jan, 7:00 PM | The Same Sunset on 16 Different Worlds 🌅 | 1:20 visual, voice coming | Uploads 13 Jan |
+| Thu 14 Jan, 9:30 PM | Flying a Plane Around the Biggest Things in Space ✈️ | 1:20 visual, voice coming | Uploads 13 Jan |
 
 ## House rules
 - No copyrighted music, no loud booms, no "comment below" lines.
