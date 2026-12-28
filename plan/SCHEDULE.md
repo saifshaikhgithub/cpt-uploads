@@ -61,15 +61,15 @@ Updated 28 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Thu 31 Dec, 9:30 PM | Your Gold Ring Came From a Dead Star 💍 | NEW trailer style, voice | Uploads 31 Dec |
 | Fri 1 Jan, 1:00 PM | Saturn Is Losing Its Rings Right Now 🪐 | Narrated | Uploads 31 Dec |
 | Fri 1 Jan, 7:00 PM | What If ALL the Ice on Earth Melted? 🌊 | NEW trailer style, voice | Uploads 31 Dec |
-| Fri 1 Jan, 9:30 PM | It's Raining DIAMONDS on Neptune Right Now 💎 | NEW trailer style, voice | Uploads 1 Jan |
+| Fri 1 Jan, 9:30 PM | Neptune Might Be Raining DIAMONDS Right Now 💎 | NEW trailer style, voice | Uploads 1 Jan |
 | Sat 2 Jan, 1:00 PM | The Planet Where the Sun Rises TWICE 🌅 | Narrated | Uploads 1 Jan |
-| Sat 2 Jan, 7:00 PM | A Star Is About to Explode. You'd See It at NOON 💥 | NEW trailer style, voice | Uploads 1 Jan |
+| Sat 2 Jan, 7:00 PM | When This Star Explodes, You'll See It at NOON 💥 | NEW trailer style, voice | Uploads 1 Jan |
 | Sat 2 Jan, 9:30 PM | What If You Fell Through the ENTIRE Earth? 🕳️ | NEW trailer style, voice | Uploads 2 Jan |
 | Sun 3 Jan, 1:00 PM | Something From Another Star Just Flew Past Us ☄️ | Narrated | Uploads 2 Jan |
-| Sun 3 Jan, 7:00 PM | The Sun Just Fired at Earth. 17 Hours to Impact ☀️ | NEW trailer style, voice | Uploads 2 Jan |
+| Sun 3 Jan, 7:00 PM | The Solar Storm That Missed Earth by ONE WEEK ☀️ | NEW trailer style, voice | Uploads 2 Jan |
 | Sun 3 Jan, 9:30 PM | A Black Hole Turned a Star Into SPAGHETTI 🍝 | NEW trailer style, voice | Uploads 3 Jan |
 | Mon 4 Jan, 1:00 PM | 100 Trillion Things Just Went Through You 👻 | Narrated | Uploads 3 Jan |
-| Mon 4 Jan, 7:00 PM | The Universe Could DELETE Itself Tonight 🫧 | NEW trailer style, voice | Uploads 3 Jan |
+| Mon 4 Jan, 7:00 PM | The Universe Could DELETE Itself Without Warning 🫧 | NEW trailer style, voice | Uploads 3 Jan |
 | Mon 4 Jan, 9:30 PM | 7 Earth-Size Planets Around ONE Tiny Star... and They're REAL 🔴 | NEW trailer style, voice | Uploads 4 Jan |
 | Tue 5 Jan, 1:00 PM | A Day Here Is Longer Than a YEAR 🤯 | Narrated | Uploads 4 Jan |
 | Tue 5 Jan, 7:00 PM | Earth's Shield Has FLIPPED 183 Times. Humans Saw the Last One 🧭 | NEW trailer style, voice | Uploads 4 Jan |
