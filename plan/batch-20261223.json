@@ -269,7 +269,10 @@
    "publishAt": "2026-12-28T19:00:00+05:30",
    "format": "visual",
    "lengthTarget": "~1:20",
-   "voice": "vidiq"
+   "voice": "vidiq",
+   "youtubeId": "3atkw_NzskU",
+   "uploaded": "2026-12-28",
+   "voiced": "vidIQ, uploaded file is L/jump/jump-voice.mp4"
   },
   {
    "uploadDay": "2026-12-28",
@@ -290,7 +293,9 @@
     "cosmic plot twist"
    ],
    "needsVoice": false,
-   "format": "narrated"
+   "format": "narrated",
+   "youtubeId": "27kaLBvDy9g",
+   "uploaded": "2026-12-28"
   },
   {
    "id": "theia",
@@ -964,6 +969,19 @@
    "eclipse (narrated)": 1253,
    "race (silent 1:09)": 1111,
    "comment": "race shows silent can work when it is a contest; voice is not the only factor"
+  },
+  {
+   "at": "2026-12-28T13:43+05:30",
+   "note": "views at 18.7 h old",
+   "swap (1:20 with voice)": 480,
+   "titan (narrated 46s)": 70,
+   "eclipse": 1269,
+   "race (silent)": 1127,
+   "scary": 843,
+   "drive": 839,
+   "fit (silent)": 264,
+   "size (silent)": 246,
+   "approach (silent)": 119
   }
  ],
  "voiceStep": "From 26 Dec narrated Shorts beat silent ones about 3 to 1 at the same age, so visual Shorts get a Laura voice before upload. vidIQ has the same voice (voiceId FGY2WhTYpPnrIDTdsKH5) and uses the free daily credits, about 1 credit per 41 characters. Steps for a Short with voice=vidiq: 1) vidiq_daily_credits_claim. 2) vidiq_voiceover_generate with scriptLines from /home/claude/v4/narr.json[id] (quoteOnly first). 3) save the line audioUrls in order to a json list, run python3 /home/claude/v4/narr.py <id> <urls.json>. 4) upload /home/claude/v4/L/<id>/<id>-voice.mp4 instead of source. If credits don't cover it, upload the silent source. For the narrated v3 ones that need voice (europa, kelt, cold): voice their lines the same way, then python3 /home/claude/v3/impvo.py <id> <urls.json> and python3 /home/claude/v3/mk.py <id> render. vidIQ credits renew by 150 on 1 Jan 2027."
