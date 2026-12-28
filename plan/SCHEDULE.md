@@ -1,9 +1,9 @@
 # Cosmic Plot Twist: Shorts schedule, 23 Dec 2026 to 14 Jan 2027
 
-Updated 28 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
+Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
 
 ## New: 20 trailer-style Shorts (asked for on 28 Dec)
-- Same look, voice and editing as the Sun-to-black-hole trailer cut: 38 seconds, non-stop camera, plot-twist freeze, perfect loop, sound on the beat.
+- Same look, voice and editing as the Sun-to-black-hole trailer cut, but 1:04 long (Saif asked for at least 1 minute on 29 Dec): non-stop camera, plot-twist freeze, perfect loop, sound on the beat.
 - They take the evening slots first, from 29 Dec to 8 Jan. The older narrated Shorts keep the 1 PM slot. The older 1:20 visual ones moved to 9 to 14 Jan.
 - Voice is local and free, so they need no credits.
 - Source code: `cpt-studio/v7`. The older "What If the Sun Became a Black Hole" Short is now on 13 Jan. Saif can still swap it for the trailer cut.
