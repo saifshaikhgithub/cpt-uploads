@@ -59,7 +59,7 @@ Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Wed 30 Dec, 7:00 PM | What If Earth Suddenly Stopped Spinning? 🌍 | NEW trailer style, voice | Uploads 29 Dec |
 | Wed 30 Dec, 9:30 PM | Ten Minutes Home 🔑 Part 6: The Key Comes Home | Story | [Uploaded](https://www.youtube.com/watch?v=9_48CnrzAfA) |
 | Thu 31 Dec, 1:00 PM | Your Gold Ring Came From a Dead Star 💍 | NEW trailer style, voice | Uploads 30 Dec |
-| Thu 31 Dec, 7:00 PM | You're 7 Billion Kilometers From Last New Year 🎆 | Narrated, being made longer | Uploads 30 Dec |
+| Thu 31 Dec, 7:00 PM | You're 7 Billion Kilometers From Last New Year 🎆 | Narrated | Uploads 30 Dec |
 | Thu 31 Dec, 9:30 PM | What If ALL the Ice on Earth Melted? 🌊 | NEW trailer style, voice | Uploads 30 Dec |
 | Fri 1 Jan, 1:00 PM | What If You Fell Through the ENTIRE Earth? 🕳️ | NEW trailer style, voice | Uploads 31 Dec |
 | Fri 1 Jan, 7:00 PM | Neptune Might Be Raining DIAMONDS Right Now 💎 | NEW trailer style, voice | Uploads 31 Dec |
@@ -76,7 +76,7 @@ Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Tue 5 Jan, 1:00 PM | Saturn Has a SIX-SIDED Storm. Nobody Drew It 🪐 | NEW trailer style, voice | Uploads 4 Jan |
 | Tue 5 Jan, 7:00 PM | A Star Is Flying Straight at Us Right Now ⭐ | NEW trailer style, voice | Uploads 4 Jan |
 | Tue 5 Jan, 9:30 PM | This Star Got KICKED OUT of Our Galaxy 💫 | NEW trailer style, voice | Uploads 4 Jan |
-| Wed 6 Jan, 1:00 PM | This Moon Has 400 Active Volcanoes 🌋 | Narrated, being made longer | Uploads 5 Jan |
+| Wed 6 Jan, 1:00 PM | This Moon Has 400 Active Volcanoes 🌋 | Narrated | Uploads 5 Jan |
 | Wed 6 Jan, 7:00 PM | The Day the Moon Was Born 💥 | 1:20 visual, voice coming | Uploads 5 Jan |
 | Wed 6 Jan, 9:30 PM | Jump Off This Cliff and You Fall for 12 MINUTES 😳 | Narrated, being made longer | Uploads 5 Jan |
 | Thu 7 Jan, 1:00 PM | Saturn Is Losing Its Rings Right Now 🪐 | Narrated, being made longer | Uploads 6 Jan |
@@ -85,7 +85,7 @@ Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Fri 8 Jan, 1:00 PM | Something From Another Star Just Flew Past Us ☄️ | Narrated, being made longer | Uploads 7 Jan |
 | Fri 8 Jan, 7:00 PM | These Planets Make MUSIC 🎵 Wait for the End | 1:20 visual, no voice | Uploads 7 Jan |
 | Fri 8 Jan, 9:30 PM | 100 Trillion Things Just Went Through You 👻 | Narrated, being made longer | Uploads 7 Jan |
-| Sat 9 Jan, 1:00 PM | A Day Here Is Longer Than a YEAR 🤯 | Narrated, being made longer | Uploads 8 Jan |
+| Sat 9 Jan, 1:00 PM | A Day Here Is Longer Than a YEAR 🤯 | Narrated | Uploads 8 Jan |
 | Sat 9 Jan, 7:00 PM | Zoom Out to the Edge of the Universe, Then Go INSIDE You 🌌 | 1:20 visual, voice coming | Uploads 8 Jan |
 | Sat 9 Jan, 9:30 PM | There Are Trillions of Planets With NO Sun 🌑 | Narrated, being made longer | Uploads 8 Jan |
 | Sun 10 Jan, 1:00 PM | Something Is Pulling Our ENTIRE Galaxy 🌌 | Narrated, being made longer | Uploads 9 Jan |

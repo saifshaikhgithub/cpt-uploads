@@ -402,7 +402,7 @@
    "needsVoice": false,
    "format": "narrated",
    "voiced": "2026-12-26 via vidIQ",
-   "needsLonger": true
+   "needsLonger": false
   },
   {
    "uploadDay": "2026-12-30",
@@ -760,7 +760,7 @@
    ],
    "needsVoice": false,
    "format": "narrated",
-   "needsLonger": true
+   "needsLonger": false
   },
   {
    "uploadDay": "2027-01-05",
@@ -963,7 +963,7 @@
    ],
    "needsVoice": false,
    "format": "narrated",
-   "needsLonger": true
+   "needsLonger": false
   },
   {
    "uploadDay": "2027-01-08",
