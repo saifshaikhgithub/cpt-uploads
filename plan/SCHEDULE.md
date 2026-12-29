@@ -53,10 +53,10 @@ Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Mon 28 Dec, 7:00 PM | How High Could You Jump on Other Worlds? 👨‍🚀 | 1:20 visual, voice added | [Uploaded](https://www.youtube.com/watch?v=3atkw_NzskU) |
 | Mon 28 Dec, 9:30 PM | Ten Minutes Home 🔑 Part 4: Eight Billion Years | Story | [Uploaded](https://www.youtube.com/watch?v=sX6-6SdzmKE) |
 | Tue 29 Dec, 1:00 PM | What If You Fell Into Jupiter? 🪐 | Narrated | [Uploaded](https://www.youtube.com/watch?v=27kaLBvDy9g) |
-| Tue 29 Dec, 7:00 PM | They Survived the Asteroid. You Saw One Today 🦖 | NEW trailer style, voice | Uploads 29 Dec |
+| Tue 29 Dec, 7:00 PM | They Survived the Asteroid. You Saw One Today 🦖 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=QdCYy4iBGM0) |
 | Tue 29 Dec, 9:30 PM | Ten Minutes Home 🔑 Part 5: He Has My Key | Story | [Uploaded](https://www.youtube.com/watch?v=sb4AUuvsdAg) |
-| Wed 30 Dec, 1:00 PM | What If the Moon Fell to Earth? 🌕 | NEW trailer style, voice | Uploads 29 Dec |
-| Wed 30 Dec, 7:00 PM | What If Earth Suddenly Stopped Spinning? 🌍 | NEW trailer style, voice | Uploads 29 Dec |
+| Wed 30 Dec, 1:00 PM | What If the Moon Fell to Earth? 🌕 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=JCLUBInZB1M) |
+| Wed 30 Dec, 7:00 PM | What If Earth Suddenly Stopped Spinning? 🌍 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=WgTldAgzOXw) |
 | Wed 30 Dec, 9:30 PM | Ten Minutes Home 🔑 Part 6: The Key Comes Home | Story | [Uploaded](https://www.youtube.com/watch?v=9_48CnrzAfA) |
 | Thu 31 Dec, 1:00 PM | Your Gold Ring Came From a Dead Star 💍 | NEW trailer style, voice | Uploads 30 Dec |
 | Thu 31 Dec, 7:00 PM | You're 7 Billion Kilometers From Last New Year 🎆 | Narrated | Uploads 30 Dec |
