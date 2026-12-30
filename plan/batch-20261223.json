@@ -1,5 +1,5 @@
 {
- "note": "Max 3 uploads a day (quota resets 13:30 IST). This file wins over any names listed in a reminder. Order changed on 29 Dec: the 20 'trailer' Shorts (1:04) go out first, three a day, until 5 Jan. The older narrated ones (35 to 47 s) must be extended past 1 minute before upload (needsLonger = true until done). storyParts: details in batch-tmh.json. Compare views of format=trailer vs narrated vs visual around 7 Jan.",
+ "note": "Max 3 uploads a day (quota resets 13:30 IST). This file wins over any names listed in a reminder. 31 Dec: ten funny 'Gary' Shorts (format funny, ids gy_...) go out two a day from 1 to 5 Jan, everything else moved back. Order changed on 29 Dec: the 20 'trailer' Shorts (1:04) go out first, three a day, until 9 Jan. The older narrated ones (35 to 47 s) must be extended past 1 minute before upload (needsLonger = true until done). storyParts: details in batch-tmh.json. Compare views of format=trailer vs narrated vs visual around 7 Jan.",
  "storyParts": {
   "2026-12-23": "tmh1",
   "2026-12-24": "tmh2",
@@ -449,6 +449,48 @@
   {
    "uploadDay": "2026-12-31",
    "publishAt": "2027-01-01T19:00:00+05:30",
+   "id": "gy_moon",
+   "source": "/home/claude/gy/out/gary-moon.mp4",
+   "file": "gary-moon.mp4",
+   "title": "The Moon Is Breaking Up With Earth 💔🌕 #shorts",
+   "categoryId": 28,
+   "text": "Gary just wants to fish. The Moon wants to talk about the 96 bags.\n\nTrue: the Moon drifts away about 1.5 inches (3.8 cm) a year. Twelve people have walked on it, Alan Shepard hit golf balls there, three Moon buggies are still parked up there, and the Apollo crews left 96 bags of human waste behind. The Moon is the main driver of the tides.\n\nSources: NASA (lunar laser ranging, Apollo 14 to 17), NOAA (tides), Royal Museums Greenwich (things left on the Moon)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "moon",
+    "funny space",
+    "talking planets",
+    "tides",
+    "apollo",
+    "moon facts",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2026-12-31",
+   "publishAt": "2027-01-01T21:30:00+05:30",
+   "id": "gy_uranus",
+   "source": "/home/claude/gy/out/gary-uranus.mp4",
+   "file": "gary-uranus.mp4",
+   "title": "Uranus Is SICK of Your Jokes 😭 #shorts",
+   "categoryId": 28,
+   "text": "Gary promised he wouldn't laugh. He lied.\n\nTrue: there is hydrogen sulfide, the rotten egg gas, in the clouds of Uranus. It is tilted about 98 degrees, probably because something huge hit it long ago. It has 13 known rings. William Herschel, who found it in 1781, wanted to name it George's Star after King George III.\n\nSources: Irwin et al. 2018 (Nature Astronomy), NASA (Uranus facts), Kegerreis et al. 2018 (Astrophysical Journal), Royal Museums Greenwich\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "uranus",
+    "uranus jokes",
+    "funny space",
+    "talking planets",
+    "space jokes",
+    "planet facts",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-01",
+   "publishAt": "2027-01-02T13:00:00+05:30",
    "id": "diamond",
    "source": "/home/claude/tr/vids/diamond/diamond-short.mp4",
    "file": "diamond-short.mp4",
@@ -468,8 +510,50 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2026-12-31",
-   "publishAt": "2027-01-01T21:30:00+05:30",
+   "uploadDay": "2027-01-01",
+   "publishAt": "2027-01-02T19:00:00+05:30",
+   "id": "gy_pluto",
+   "source": "/home/claude/gy/out/gary-pluto.mp4",
+   "file": "gary-pluto.mp4",
+   "title": "Pluto Came Back... and He's MAD 😤 #shorts",
+   "categoryId": 28,
+   "text": "Pluto has some questions about that meeting in 2006.\n\nTrue: Pluto was found in 1930 and reclassified in 2006, and one Pluto year is 248 Earth years, so it never finished a single year as a planet. New Horizons flew for nine and a half years to get there and went straight past. The big heart is real and is called Tombaugh Regio. Eris, Haumea, Makemake and Ceres are the other four recognized dwarf planets.\n\nSources: NASA (Pluto facts, New Horizons), IAU 2006 (definition of a planet)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "pluto",
+    "pluto is a planet",
+    "funny space",
+    "talking planets",
+    "dwarf planet",
+    "new horizons",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-01",
+   "publishAt": "2027-01-02T21:30:00+05:30",
+   "id": "gy_sun",
+   "source": "/home/claude/gy/out/gary-sun.mp4",
+   "file": "gary-sun.mp4",
+   "title": "The Sun Woke Him Up at 3 AM ☀️😡 #shorts",
+   "categoryId": 28,
+   "text": "The Sun is a morning person. Gary is not.\n\nTrue: the Sun is about 4.6 billion years old and turns around 4 million metric tons of matter into energy every second. It's 93 million miles away, so its light is about 8 minutes and 20 seconds old when it burns your neck. In about 5 billion years it will swell into a red giant and may swallow Earth.\n\nSources: NASA (Sun facts), Schröder & Smith 2008 (MNRAS)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "sun",
+    "funny space",
+    "talking planets",
+    "sun facts",
+    "red giant",
+    "space jokes",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-02",
+   "publishAt": "2027-01-03T13:00:00+05:30",
    "id": "betel",
    "source": "/home/claude/tr/vids/betel/betel-short.mp4",
    "file": "betel-short.mp4",
@@ -489,8 +573,50 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-01",
-   "publishAt": "2027-01-02T13:00:00+05:30",
+   "uploadDay": "2027-01-02",
+   "publishAt": "2027-01-03T19:00:00+05:30",
+   "id": "gy_hole",
+   "source": "/home/claude/gy/out/gary-hole.mp4",
+   "file": "gary-hole.mp4",
+   "title": "A Black Hole Ate My Sandwich 🥪⚫ #shorts",
+   "categoryId": 28,
+   "text": "It says it didn't. It has crumbs on its face.\n\nTrue: a black hole isn't a vacuum cleaner. Swap the Sun for one with the same mass and Earth would keep its orbit, in the dark. Fall in and you get stretched long and thin, and scientists really call that spaghettification. Time does run slower close to one. Five minutes for sixty years would need you to hover absurdly close to the edge.\n\nSources: NASA (black holes), ESA/Hubble (spaghettification), general relativity (gravitational time dilation)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "black hole",
+    "funny space",
+    "talking planets",
+    "spaghettification",
+    "time dilation",
+    "space jokes",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-02",
+   "publishAt": "2027-01-03T21:30:00+05:30",
+   "id": "gy_mars",
+   "source": "/home/claude/gy/out/gary-mars.mp4",
+   "file": "gary-mars.mp4",
+   "title": "Mars Is Tired of Waiting for Us 🔴🥺 #shorts",
+   "categoryId": 28,
+   "text": "He cleaned up and everything.\n\nTrue: in August 1969, NASA's Wernher von Braun presented a plan to land people on Mars in August 1982. Curiosity hummed Happy Birthday to itself in 2013. Opportunity was built for 90 days and lasted more than 14 years. The air is about 95% carbon dioxide, and Olympus Mons is about two and a half times as tall as Everest.\n\nSources: NASA (von Braun's 1969 briefing, Curiosity, Opportunity, Mars facts)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "mars",
+    "funny space",
+    "talking planets",
+    "curiosity rover",
+    "opportunity rover",
+    "mars facts",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-03",
+   "publishAt": "2027-01-04T13:00:00+05:30",
    "id": "flare",
    "source": "/home/claude/tr/vids/flare/flare-short.mp4",
    "file": "flare-short.mp4",
@@ -510,8 +636,50 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-01",
-   "publishAt": "2027-01-02T19:00:00+05:30",
+   "uploadDay": "2027-01-03",
+   "publishAt": "2027-01-04T19:00:00+05:30",
+   "id": "gy_apophis",
+   "source": "/home/claude/gy/out/gary-apophis.mp4",
+   "file": "gary-apophis.mp4",
+   "title": "This Asteroid Comes on FRIDAY THE 13TH ☄️😱 #shorts",
+   "categoryId": 28,
+   "text": "Yes, really. It's in the calendar.\n\nTrue: asteroid Apophis passes about 32,000 km (20,000 miles) above Earth on Friday, April 13, 2029. That's closer than TV satellites. It's about 340 meters across, and NASA has ruled out an impact for at least 100 years. Around 2 billion people could see it without a telescope. It's named after the Egyptian god of chaos.\n\nSources: NASA/JPL (2021 radar results), ESA (Apophis and the Ramses mission)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "apophis",
+    "asteroid 2029",
+    "friday the 13th",
+    "funny space",
+    "asteroid",
+    "space jokes",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-03",
+   "publishAt": "2027-01-04T21:30:00+05:30",
+   "id": "gy_saturn",
+   "source": "/home/claude/gy/out/gary-saturn.mp4",
+   "file": "gary-saturn.mp4",
+   "title": "Saturn Wanted to Go Swimming 🪐💦 #shorts",
+   "categoryId": 28,
+   "text": "Hold her moons.\n\nTrue: Saturn has 293 confirmed moons as of 2026. It's as heavy as 95 Earths and about 9 times as wide, but it is less dense than water. Its rings are mostly water ice, and scientists still argue about how old they are. (No, there is no ocean big enough.)\n\nSources: NASA (Saturn facts, Saturn moons, August 2026), Iess et al. 2019 (Science), Hyodo et al. 2024 (Nature Geoscience)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "saturn",
+    "funny space",
+    "talking planets",
+    "saturn rings",
+    "saturn moons",
+    "space jokes",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-04",
+   "publishAt": "2027-01-05T13:00:00+05:30",
    "id": "spaghetti",
    "source": "/home/claude/tr/vids/spaghetti/spaghetti-short.mp4",
    "file": "spaghetti-short.mp4",
@@ -531,8 +699,50 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-01",
-   "publishAt": "2027-01-02T21:30:00+05:30",
+   "uploadDay": "2027-01-04",
+   "publishAt": "2027-01-05T19:00:00+05:30",
+   "id": "gy_jupiter",
+   "source": "/home/claude/gy/out/gary-jupiter.mp4",
+   "file": "gary-jupiter.mp4",
+   "title": "Jupiter Has a Really Big PIMPLE 😳🔴 #shorts",
+   "categoryId": 28,
+   "text": "Somebody had to tell him.\n\nTrue: the Great Red Spot is a storm wider than Earth that has been watched since at least 1831. In July 1994, 21 pieces of comet Shoemaker-Levy 9 crashed into Jupiter. Its gravity throws some space rocks away from us and sends others our way. The dinosaur part is one idea scientists have published, not a proven fact.\n\nSources: NASA (Jupiter facts, Shoemaker-Levy 9), Sánchez-Lavega et al. 2024 (Geophysical Research Letters), Horner & Jones 2008, Siraj & Loeb 2021 (Scientific Reports)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "jupiter",
+    "great red spot",
+    "funny space",
+    "talking planets",
+    "dinosaurs",
+    "space jokes",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-04",
+   "publishAt": "2027-01-05T21:30:00+05:30",
+   "id": "gy_venus",
+   "source": "/home/claude/gy/out/gary-venus.mp4",
+   "file": "gary-venus.mp4",
+   "title": "Never Let Venus HUG You 🥵 #shorts",
+   "categoryId": 28,
+   "text": "She only wants one hug.\n\nTrue: Venus is about 465°C (870°F) at the surface with an atmosphere that is about 96% carbon dioxide. One turn takes 243 Earth days, longer than its 225-day year, and it spins backwards. Its sulfuric acid rain dries up before it reaches the ground. The Soviet lander Venera 13 lasted 127 minutes in 1982.\n\nSources: NASA (Venus facts, Venera 13), ESA (Venus Express)\n\nGary and his talking visitors are made up. The facts are real, and the ones marked TRUE on screen are listed here with sources. Animation made with 3D code. Planet maps: NASA / Planet Pixel Emporium.\n\n#space #funny #shorts",
+   "tags": [
+    "venus",
+    "funny space",
+    "talking planets",
+    "venus facts",
+    "venera 13",
+    "space jokes",
+    "cosmic plot twist"
+   ],
+   "format": "funny",
+   "needsLonger": false
+  },
+  {
+   "uploadDay": "2027-01-05",
+   "publishAt": "2027-01-06T13:00:00+05:30",
    "id": "vacuum",
    "source": "/home/claude/tr/vids/vacuum/vacuum-short.mp4",
    "file": "vacuum-short.mp4",
@@ -552,8 +762,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-02",
-   "publishAt": "2027-01-03T13:00:00+05:30",
+   "uploadDay": "2027-01-05",
+   "publishAt": "2027-01-06T19:00:00+05:30",
    "id": "trappist",
    "source": "/home/claude/tr/vids/trappist/trappist-short.mp4",
    "file": "trappist-short.mp4",
@@ -573,8 +783,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-02",
-   "publishAt": "2027-01-03T19:00:00+05:30",
+   "uploadDay": "2027-01-05",
+   "publishAt": "2027-01-06T21:30:00+05:30",
    "id": "nomagnet",
    "source": "/home/claude/tr/vids/nomagnet/nomagnet-short.mp4",
    "file": "nomagnet-short.mp4",
@@ -594,8 +804,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-02",
-   "publishAt": "2027-01-03T21:30:00+05:30",
+   "uploadDay": "2027-01-06",
+   "publishAt": "2027-01-07T13:00:00+05:30",
    "id": "merger",
    "source": "/home/claude/tr/vids/merger/merger-short.mp4",
    "file": "merger-short.mp4",
@@ -615,8 +825,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-03",
-   "publishAt": "2027-01-04T13:00:00+05:30",
+   "uploadDay": "2027-01-06",
+   "publishAt": "2027-01-07T19:00:00+05:30",
    "id": "snowball",
    "source": "/home/claude/tr/vids/snowball/snowball-short.mp4",
    "file": "snowball-short.mp4",
@@ -636,8 +846,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-03",
-   "publishAt": "2027-01-04T19:00:00+05:30",
+   "uploadDay": "2027-01-06",
+   "publishAt": "2027-01-07T21:30:00+05:30",
    "id": "glass",
    "source": "/home/claude/tr/vids/glass/glass-short.mp4",
    "file": "glass-short.mp4",
@@ -657,8 +867,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-03",
-   "publishAt": "2027-01-04T21:30:00+05:30",
+   "uploadDay": "2027-01-07",
+   "publishAt": "2027-01-08T13:00:00+05:30",
    "id": "magnetar",
    "source": "/home/claude/tr/vids/magnetar/magnetar-short.mp4",
    "file": "magnetar-short.mp4",
@@ -678,8 +888,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-04",
-   "publishAt": "2027-01-05T13:00:00+05:30",
+   "uploadDay": "2027-01-07",
+   "publishAt": "2027-01-08T19:00:00+05:30",
    "id": "hexagon",
    "source": "/home/claude/tr/vids/hexagon/hexagon-short.mp4",
    "file": "hexagon-short.mp4",
@@ -699,8 +909,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-04",
-   "publishAt": "2027-01-05T19:00:00+05:30",
+   "uploadDay": "2027-01-07",
+   "publishAt": "2027-01-08T21:30:00+05:30",
    "id": "star710",
    "source": "/home/claude/tr/vids/star710/star710-short.mp4",
    "file": "star710-short.mp4",
@@ -720,8 +930,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-04",
-   "publishAt": "2027-01-05T21:30:00+05:30",
+   "uploadDay": "2027-01-08",
+   "publishAt": "2027-01-09T13:00:00+05:30",
    "id": "hyperstar",
    "source": "/home/claude/tr/vids/hyperstar/hyperstar-short.mp4",
    "file": "hyperstar-short.mp4",
@@ -741,8 +951,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-05",
-   "publishAt": "2027-01-06T13:00:00+05:30",
+   "uploadDay": "2027-01-08",
+   "publishAt": "2027-01-09T19:00:00+05:30",
    "id": "io",
    "source": "/home/claude/v3/s/io/io-short.mp4",
    "file": "io-short.mp4",
@@ -763,8 +973,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-05",
-   "publishAt": "2027-01-06T19:00:00+05:30",
+   "uploadDay": "2027-01-08",
+   "publishAt": "2027-01-09T21:30:00+05:30",
    "id": "theia",
    "source": "/home/claude/v4/L/theia/theia-short.mp4",
    "file": "theia-short.mp4",
@@ -787,8 +997,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-05",
-   "publishAt": "2027-01-06T21:30:00+05:30",
+   "uploadDay": "2027-01-09",
+   "publishAt": "2027-01-10T13:00:00+05:30",
    "id": "cliff",
    "source": "/home/claude/v3/s/cliff/cliff-short.mp4",
    "file": "cliff-short.mp4",
@@ -809,8 +1019,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-06",
-   "publishAt": "2027-01-07T13:00:00+05:30",
+   "uploadDay": "2027-01-09",
+   "publishAt": "2027-01-10T19:00:00+05:30",
    "id": "rings",
    "source": "/home/claude/v3/s/rings/rings-short.mp4",
    "file": "rings-short.mp4",
@@ -831,8 +1041,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-06",
-   "publishAt": "2027-01-07T19:00:00+05:30",
+   "uploadDay": "2027-01-09",
+   "publishAt": "2027-01-10T21:30:00+05:30",
    "id": "light",
    "source": "/home/claude/v4/L/light/light-short.mp4",
    "file": "light-short.mp4",
@@ -855,8 +1065,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-06",
-   "publishAt": "2027-01-07T21:30:00+05:30",
+   "uploadDay": "2027-01-10",
+   "publishAt": "2027-01-11T13:00:00+05:30",
    "id": "mercury",
    "source": "/home/claude/v3/s/mercury/mercury-short.mp4",
    "file": "mercury-short.mp4",
@@ -877,8 +1087,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-07",
-   "publishAt": "2027-01-08T13:00:00+05:30",
+   "uploadDay": "2027-01-10",
+   "publishAt": "2027-01-11T19:00:00+05:30",
    "id": "atlas",
    "source": "/home/claude/v3/s/atlas/atlas-short.mp4",
    "file": "atlas-short.mp4",
@@ -899,8 +1109,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-07",
-   "publishAt": "2027-01-08T19:00:00+05:30",
+   "uploadDay": "2027-01-10",
+   "publishAt": "2027-01-11T21:30:00+05:30",
    "id": "music",
    "source": "/home/claude/v4/L/music/music-short.mp4",
    "file": "music-short.mp4",
@@ -922,8 +1132,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-07",
-   "publishAt": "2027-01-08T21:30:00+05:30",
+   "uploadDay": "2027-01-11",
+   "publishAt": "2027-01-12T13:00:00+05:30",
    "id": "neutrino",
    "source": "/home/claude/v3/s/neutrino/neutrino-short.mp4",
    "file": "neutrino-short.mp4",
@@ -944,8 +1154,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-08",
-   "publishAt": "2027-01-09T13:00:00+05:30",
+   "uploadDay": "2027-01-11",
+   "publishAt": "2027-01-12T19:00:00+05:30",
    "id": "venus",
    "source": "/home/claude/v3/s/venus/venus-short.mp4",
    "file": "venus-short.mp4",
@@ -966,8 +1176,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-08",
-   "publishAt": "2027-01-09T19:00:00+05:30",
+   "uploadDay": "2027-01-11",
+   "publishAt": "2027-01-12T21:30:00+05:30",
    "id": "zoom",
    "source": "/home/claude/v4/L/zoom/zoom-short.mp4",
    "file": "zoom-short.mp4",
@@ -991,8 +1201,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-08",
-   "publishAt": "2027-01-09T21:30:00+05:30",
+   "uploadDay": "2027-01-12",
+   "publishAt": "2027-01-13T13:00:00+05:30",
    "id": "rogue",
    "source": "/home/claude/v3/s/rogue/rogue-short.mp4",
    "file": "rogue-short.mp4",
@@ -1013,8 +1223,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-09",
-   "publishAt": "2027-01-10T13:00:00+05:30",
+   "uploadDay": "2027-01-12",
+   "publishAt": "2027-01-13T19:00:00+05:30",
    "id": "attractor",
    "source": "/home/claude/v3/s/attractor/attractor-short.mp4",
    "file": "attractor-short.mp4",
@@ -1035,8 +1245,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-09",
-   "publishAt": "2027-01-10T19:00:00+05:30",
+   "uploadDay": "2027-01-12",
+   "publishAt": "2027-01-13T21:30:00+05:30",
    "id": "aster",
    "source": "/home/claude/v4/L/aster/aster-short.mp4",
    "file": "aster-short.mp4",
@@ -1060,8 +1270,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-09",
-   "publishAt": "2027-01-10T21:30:00+05:30",
+   "uploadDay": "2027-01-13",
+   "publishAt": "2027-01-14T13:00:00+05:30",
    "id": "europa",
    "source": "/home/claude/v3/s/europa/europa-short.mp4",
    "file": "europa-short.mp4",
@@ -1082,8 +1292,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-10",
-   "publishAt": "2027-01-11T13:00:00+05:30",
+   "uploadDay": "2027-01-13",
+   "publishAt": "2027-01-14T19:00:00+05:30",
    "id": "kelt",
    "source": "/home/claude/v3/s/kelt/kelt-short.mp4",
    "file": "kelt-short.mp4",
@@ -1104,8 +1314,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-10",
-   "publishAt": "2027-01-11T19:00:00+05:30",
+   "uploadDay": "2027-01-13",
+   "publishAt": "2027-01-14T21:30:00+05:30",
    "id": "shrink",
    "source": "/home/claude/v4/L/shrink/shrink-short.mp4",
    "file": "shrink-short.mp4",
@@ -1129,8 +1339,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-10",
-   "publishAt": "2027-01-11T21:30:00+05:30",
+   "uploadDay": "2027-01-14",
+   "publishAt": "2027-01-15T13:00:00+05:30",
    "id": "sand",
    "source": "/home/claude/v4/L/sand/sand-short.mp4",
    "file": "sand-short.mp4",
@@ -1154,8 +1364,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-11",
-   "publishAt": "2027-01-12T13:00:00+05:30",
+   "uploadDay": "2027-01-14",
+   "publishAt": "2027-01-15T19:00:00+05:30",
    "id": "cold",
    "source": "/home/claude/v3/s/cold/cold-short.mp4",
    "file": "cold-short.mp4",
@@ -1176,8 +1386,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-11",
-   "publishAt": "2027-01-12T19:00:00+05:30",
+   "uploadDay": "2027-01-14",
+   "publishAt": "2027-01-15T21:30:00+05:30",
    "id": "drop",
    "source": "/home/claude/v4/L/drop/drop-short.mp4",
    "file": "drop-short.mp4",
@@ -1201,8 +1411,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-11",
-   "publishAt": "2027-01-12T21:30:00+05:30",
+   "uploadDay": "2027-01-15",
+   "publishAt": "2027-01-16T13:00:00+05:30",
    "id": "sundeath",
    "source": "/home/claude/v4/L/sundeath/sundeath-short.mp4",
    "file": "sundeath-short.mp4",
@@ -1226,8 +1436,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-12",
-   "publishAt": "2027-01-13T13:00:00+05:30",
+   "uploadDay": "2027-01-15",
+   "publishAt": "2027-01-16T19:00:00+05:30",
    "id": "sunbh",
    "source": "/home/claude/v3/s/sunbh/sunbh-short.mp4",
    "file": "sunbh-short.mp4",
@@ -1248,8 +1458,8 @@
    "needsLonger": true
   },
   {
-   "uploadDay": "2027-01-12",
-   "publishAt": "2027-01-13T19:00:00+05:30",
+   "uploadDay": "2027-01-15",
+   "publishAt": "2027-01-16T21:30:00+05:30",
    "id": "spin",
    "source": "/home/claude/v4/L/spin/spin-short.mp4",
    "file": "spin-short.mp4",
@@ -1273,8 +1483,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-12",
-   "publishAt": "2027-01-13T21:30:00+05:30",
+   "uploadDay": "2027-01-16",
+   "publishAt": "2027-01-17T13:00:00+05:30",
    "id": "between",
    "source": "/home/claude/v4/L/between/between-short.mp4",
    "file": "between-short.mp4",
@@ -1298,8 +1508,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-13",
-   "publishAt": "2027-01-14T13:00:00+05:30",
+   "uploadDay": "2027-01-16",
+   "publishAt": "2027-01-17T19:00:00+05:30",
    "id": "hot",
    "source": "/home/claude/v4/L/hot/hot-short.mp4",
    "file": "hot-short.mp4",
@@ -1323,8 +1533,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-13",
-   "publishAt": "2027-01-14T19:00:00+05:30",
+   "uploadDay": "2027-01-16",
+   "publishAt": "2027-01-17T21:30:00+05:30",
    "id": "sunsets",
    "source": "/home/claude/v4/L/sunsets/sunsets-short.mp4",
    "file": "sunsets-short.mp4",
@@ -1348,8 +1558,8 @@
    "needsLonger": false
   },
   {
-   "uploadDay": "2027-01-13",
-   "publishAt": "2027-01-14T21:30:00+05:30",
+   "uploadDay": "2027-01-17",
+   "publishAt": "2027-01-18T13:00:00+05:30",
    "id": "plane",
    "source": "/home/claude/v4/L/plane/plane-short.mp4",
    "file": "plane-short.mp4",
