@@ -1,6 +1,6 @@
 # Cosmic Plot Twist: Shorts schedule, 23 Dec 2026 to 14 Jan 2027
 
-Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
+Updated 30 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
 
 ## New: 20 trailer-style Shorts (asked for on 28 Dec)
 - Same look, voice and editing as the Sun-to-black-hole trailer cut, but 1:04 long, because Saif asked for at least 1 minute on 29 Dec.
@@ -28,6 +28,7 @@ Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Jupiter is coming | No | 119 |
 | Fly on Titan | Yes | 70 |
 
+- First trailer-style Short (They Survived the Asteroid): 223 views after about 19 hours, against 839 to 1,269 for the best narrated ones at the same age. One Short is too few to judge. Look again on 31 Dec with four or five out.
 - Voice seems to help, but a race with a winner did well without it.
 - Multi-part stories get almost no views. No more after Ten Minutes Home.
 
@@ -58,9 +59,9 @@ Updated 29 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Wed 30 Dec, 1:00 PM | What If the Moon Fell to Earth? 🌕 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=JCLUBInZB1M) |
 | Wed 30 Dec, 7:00 PM | What If Earth Suddenly Stopped Spinning? 🌍 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=WgTldAgzOXw) |
 | Wed 30 Dec, 9:30 PM | Ten Minutes Home 🔑 Part 6: The Key Comes Home | Story | [Uploaded](https://www.youtube.com/watch?v=9_48CnrzAfA) |
-| Thu 31 Dec, 1:00 PM | Your Gold Ring Came From a Dead Star 💍 | NEW trailer style, voice | Uploads 30 Dec |
-| Thu 31 Dec, 7:00 PM | You're 7 Billion Kilometers From Last New Year 🎆 | Narrated | Uploads 30 Dec |
-| Thu 31 Dec, 9:30 PM | What If ALL the Ice on Earth Melted? 🌊 | NEW trailer style, voice | Uploads 30 Dec |
+| Thu 31 Dec, 1:00 PM | Your Gold Ring Came From a Dead Star 💍 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=psSOPlQs65Q) |
+| Thu 31 Dec, 7:00 PM | You're 7 Billion Kilometers From Last New Year 🎆 | Narrated | [Uploaded](https://www.youtube.com/watch?v=1_U1aBUf9u0) |
+| Thu 31 Dec, 9:30 PM | What If ALL the Ice on Earth Melted? 🌊 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=s5mVrPSNmBo) |
 | Fri 1 Jan, 1:00 PM | What If You Fell Through the ENTIRE Earth? 🕳️ | NEW trailer style, voice | Uploads 31 Dec |
 | Fri 1 Jan, 7:00 PM | Neptune Might Be Raining DIAMONDS Right Now 💎 | NEW trailer style, voice | Uploads 31 Dec |
 | Fri 1 Jan, 9:30 PM | When This Star Explodes, You'll See It at NOON 💥 | NEW trailer style, voice | Uploads 31 Dec |
