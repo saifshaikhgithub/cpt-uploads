@@ -806,7 +806,7 @@
    ],
    "needsVoice": false,
    "format": "narrated",
-   "needsLonger": true
+   "needsLonger": false
   },
   {
    "uploadDay": "2027-01-06",
@@ -828,7 +828,7 @@
    ],
    "needsVoice": false,
    "format": "narrated",
-   "needsLonger": true
+   "needsLonger": false
   },
   {
    "uploadDay": "2027-01-06",
@@ -874,7 +874,7 @@
    ],
    "needsVoice": false,
    "format": "narrated",
-   "needsLonger": true
+   "needsLonger": false
   },
   {
    "uploadDay": "2027-01-07",

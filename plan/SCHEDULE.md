@@ -79,10 +79,10 @@ Updated 30 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Tue 5 Jan, 9:30 PM | This Star Got KICKED OUT of Our Galaxy 💫 | NEW trailer style, voice | Uploads 4 Jan |
 | Wed 6 Jan, 1:00 PM | This Moon Has 400 Active Volcanoes 🌋 | Narrated | Uploads 5 Jan |
 | Wed 6 Jan, 7:00 PM | The Day the Moon Was Born 💥 | 1:20 visual, voice coming | Uploads 5 Jan |
-| Wed 6 Jan, 9:30 PM | Jump Off This Cliff and You Fall for 12 MINUTES 😳 | Narrated, being made longer | Uploads 5 Jan |
-| Thu 7 Jan, 1:00 PM | Saturn Is Losing Its Rings Right Now 🪐 | Narrated, being made longer | Uploads 6 Jan |
+| Wed 6 Jan, 9:30 PM | Jump Off This Cliff and You Fall for 12 MINUTES 😳 | Narrated | Uploads 5 Jan |
+| Thu 7 Jan, 1:00 PM | Saturn Is Losing Its Rings Right Now 🪐 | Narrated | Uploads 6 Jan |
 | Thu 7 Jan, 7:00 PM | The Speed of Light Is Painfully SLOW 🐌 | 1:20 visual, voice coming | Uploads 6 Jan |
-| Thu 7 Jan, 9:30 PM | The Planet Where the Sun Rises TWICE 🌅 | Narrated, being made longer | Uploads 6 Jan |
+| Thu 7 Jan, 9:30 PM | The Planet Where the Sun Rises TWICE 🌅 | Narrated | Uploads 6 Jan |
 | Fri 8 Jan, 1:00 PM | Something From Another Star Just Flew Past Us ☄️ | Narrated, being made longer | Uploads 7 Jan |
 | Fri 8 Jan, 7:00 PM | These Planets Make MUSIC 🎵 Wait for the End | 1:20 visual, no voice | Uploads 7 Jan |
 | Fri 8 Jan, 9:30 PM | 100 Trillion Things Just Went Through You 👻 | Narrated, being made longer | Uploads 7 Jan |
