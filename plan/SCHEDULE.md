@@ -1,15 +1,22 @@
-# Cosmic Plot Twist: Shorts schedule, 23 Dec 2026 to 14 Jan 2027
+# Cosmic Plot Twist: Shorts schedule, 23 Dec 2026 to 18 Jan 2027
 
-Updated 30 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
+Updated 31 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
 
-## New: 20 trailer-style Shorts (asked for on 28 Dec)
+## Newest: 10 funny Shorts, "Gary vs the planets" (asked for on 31 Dec)
+- Gary is a grumpy old fisherman who only wants to fish. In each Short a planet, star or black hole with a giant face rises over the sea and argues with him. Each one is 1:10 or longer.
+- Every joke is built on a true fact, and a green "TRUE" label shows it on screen. Sources are in each description.
+- They go out first, two a day at 7 PM and 9:30 PM, from 1 to 5 Jan. A trailer-style one keeps the 1 PM slot. Everything else moved back three or four days.
+- Voices: vidIQ dialogue, about 10 credits per Short. Moon and Uranus are paid with the credits of 31 Dec, Pluto and the Sun with those of 1 Jan, the rest with the 150 that arrive on 1 Jan.
+- Our own source code: `cpt-studio/gy`. The 3D engine (3D Animator Lite) may be used for monetized videos, but its files must never go into a repo or be passed on.
+
+## 20 trailer-style Shorts (asked for on 28 Dec)
 - Same look, voice and editing as the Sun-to-black-hole trailer cut, but 1:04 long, because Saif asked for at least 1 minute on 29 Dec.
-- They go out first, three a day (1 PM, 7 PM, 9:30 PM), from 29 Dec to 5 Jan.
+- They started on 29 Dec and run until 9 Jan.
 - Voice is local and free, so they need no credits. Source code: `cpt-studio/v7`.
 
 ## Every Short is now 1 minute or longer
-- The older narrated Shorts were 35 to 47 seconds. Each gets four or so new lines and new shots (`v3/bookx.py`), and goes out between 6 and 13 Jan. The New Year one is done first, for 31 Dec.
-- The older "What If the Sun Became a Black Hole" Short is on 13 Jan. Saif can still swap it for the trailer cut.
+- The older narrated Shorts were 35 to 47 seconds. Each gets four or so new lines and new shots (`v3/bookx.py`), and goes out between 9 and 16 Jan. The New Year one is done first, for 31 Dec.
+- The older "What If the Sun Became a Black Hole" Short is on 16 Jan. Saif can still swap it for the trailer cut.
 
 ## Voice
 - Nothing is needed from Saif. vidIQ has the same Laura voice as ElevenLabs, paid with the free daily credits (20 a day, about 14 per Short, plus 150 more on 1 Jan).
