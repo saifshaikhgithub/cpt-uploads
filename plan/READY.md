@@ -1,8 +1,6 @@
-# 30 Dec run: all three are on YouTube (newyear 1_U1aBUf9u0, neutron psSOPlQs65Q, melt s5mVrPSNmBo)
-# Drafts ready for 31 Dec, 13:40 IST (publish each with vidiq_social_post_publish, then poll status)
-- core: postId 25da6a9e-6c9d-4b22-8e35-e98c8a4c59a2 revision 1ac24a18 (live 1 Jan 13:00)
-- gy_moon: postId e9cd069a-ce06-4bef-83a4-c14589da4e3c revision 27f3c39b (live 1 Jan 19:00)
-- gy_uranus: postId 60fa6e96-be66-45b8-b392-3bce1172c2c1 revision b845b6e1 (live 1 Jan 21:30)
+# 31 Dec run: all three are on YouTube (core NoMT2FdXzB4, gy_moon IQ3B-fnBmTM, gy_uranus mL5-Q-u8JbM)
+# Views and retention are free to read in YouTube Studio through the built-in browser: studio.youtube.com/video/<id>/analytics (signed in as the channel)
+# From 6 Jan: one trailer, one comparison (needs Laura's voice first: drop, light, aster, spin, ...), one narrated a day
 # Drafts ready for later days
 - diamond: postId 2d2e595e-ae50-4ad4-9992-9531a1f454b0 revision ff830a69 (upload 1 Jan, live 2 Jan 13:00)
 - betel: postId e627471d-9742-47da-b369-07a8f1709488 revision 4c086675 (upload 2 Jan, live 3 Jan 13:00)
