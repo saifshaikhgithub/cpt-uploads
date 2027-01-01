@@ -8,6 +8,8 @@
 - gy_hole: postId 6b2fd7cb-d6ff-43d5-a5c9-956a56dcb048 revision 86023f5f (upload 2 Jan, live 3 Jan 19:00)
 - gy_mars: postId e72aaf02-7b0c-47c1-9249-40ae28ec1874 revision e8e9b93c (upload 2 Jan, live 3 Jan 21:30)
 - flare: postId 0009f122-8c8f-4b87-908a-aa5955bc1282 revision 9e5eb750 (upload 3 Jan, live 4 Jan 13:00)
+- gy_apophis: postId 1b05b3ae-12b4-4ea2-b35b-6bf8e0a80024 revision e10fc655 (upload 3 Jan, live 4 Jan 19:00)
+- gy_saturn: postId 6992cf62-9bf2-42eb-bdb9-d1288bbcea2e revision fbbe9ca9 (upload 3 Jan, live 4 Jan 21:30)
 - spaghetti: postId 86bca63d-2123-4139-a9b8-63abc269fd2e revision c25bba28 (upload 4 Jan, live 5 Jan 13:00)
 - vacuum: postId 28c2727f-f8f5-48e9-9e2b-b7e37c6dda6b revision d15c3ca1 (upload 5 Jan, live 6 Jan 13:00)
 - trappist: postId 8d50e312-b62a-4321-b8fd-be6b7c3686ef revision a32ea5c7 (upload 6 Jan, live 7 Jan 13:00)
