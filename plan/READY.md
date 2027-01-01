@@ -5,6 +5,8 @@
 # WORKSPACE WAS RESET in the night to 1 Jan: everything drawn but not uploaded was lost. cpt-studio/setup.sh rebuilds the working folders. So from now on: draw, push3.sh, vidiq_video_upload and draft straight away.
 # Drafts ready (publish with vidiq_social_post_publish on the upload day, 13:40 IST)
 - betel: postId e627471d-9742-47da-b369-07a8f1709488 revision 4c086675 (upload 2 Jan, live 3 Jan 13:00)
+- gy_hole: postId 6b2fd7cb-d6ff-43d5-a5c9-956a56dcb048 revision 86023f5f (upload 2 Jan, live 3 Jan 19:00)
+- gy_mars: postId e72aaf02-7b0c-47c1-9249-40ae28ec1874 revision e8e9b93c (upload 2 Jan, live 3 Jan 21:30)
 - flare: postId 0009f122-8c8f-4b87-908a-aa5955bc1282 revision 9e5eb750 (upload 3 Jan, live 4 Jan 13:00)
 - spaghetti: postId 86bca63d-2123-4139-a9b8-63abc269fd2e revision c25bba28 (upload 4 Jan, live 5 Jan 13:00)
 - vacuum: postId 28c2727f-f8f5-48e9-9e2b-b7e37c6dda6b revision d15c3ca1 (upload 5 Jan, live 6 Jan 13:00)
