@@ -1,4 +1,4 @@
-# 1 Jan run: diamond o6B5af4ZzaA and gy_pluto GW5DYmcVOHw are on YouTube. gy_sun (postId cf515d1e-5db6-4823-a0b6-f4e75965782f) was still waiting for YouTube's request limit at 14:40, check its status.
+# 1 Jan run: all three are on YouTube (diamond o6B5af4ZzaA, gy_pluto GW5DYmcVOHw, gy_sun OFnSUQY_sEY)
 # 31 Dec run: all three are on YouTube (core NoMT2FdXzB4, gy_moon IQ3B-fnBmTM, gy_uranus mL5-Q-u8JbM)
 # Views and retention are free to read in YouTube Studio through the built-in browser: studio.youtube.com/video/<id>/analytics (signed in as the channel)
 # From 6 Jan: one trailer, one comparison (needs Laura's voice first: drop, light, aster, spin, ...), one narrated a day

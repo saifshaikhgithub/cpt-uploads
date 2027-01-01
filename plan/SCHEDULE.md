@@ -1,6 +1,6 @@
 # Cosmic Plot Twist: Shorts schedule, 23 Dec 2026 to 18 Jan 2027
 
-Updated 31 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
+Updated 1 Jan 2027. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
 
 ## Newest: 10 funny Shorts, "Gary vs the planets" (asked for on 31 Dec)
 - Gary is a grumpy old fisherman who only wants to fish. In each Short a planet, star or black hole with a giant face rises over the sea and argues with him. Each one is 1:10 or longer.
@@ -88,7 +88,7 @@ Updated 31 Dec 2026. The working copy is `plan/batch-20261223.json` in the cpt-u
 | Fri 1 Jan, 9:30 PM | Uranus Is SICK of Your Jokes 😭 | NEW funny: Gary vs the planets | [Uploaded](https://www.youtube.com/watch?v=mL5-Q-u8JbM) |
 | Sat 2 Jan, 1:00 PM | Neptune Might Be Raining DIAMONDS Right Now 💎 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=o6B5af4ZzaA) |
 | Sat 2 Jan, 7:00 PM | Pluto Came Back... and He's MAD 😤 | NEW funny: Gary vs the planets | [Uploaded](https://www.youtube.com/watch?v=GW5DYmcVOHw) |
-| Sat 2 Jan, 9:30 PM | The Sun Woke Him Up at 3 AM ☀️😡 | NEW funny: Gary vs the planets | Uploads 1 Jan |
+| Sat 2 Jan, 9:30 PM | The Sun Woke Him Up at 3 AM ☀️😡 | NEW funny: Gary vs the planets | [Uploaded](https://www.youtube.com/watch?v=OFnSUQY_sEY) |
 | Sun 3 Jan, 1:00 PM | When This Star Explodes, You'll See It at NOON 💥 | NEW trailer style, voice | Uploads 2 Jan |
 | Sun 3 Jan, 7:00 PM | A Black Hole Ate My Sandwich 🥪⚫ | NEW funny: Gary vs the planets | Uploads 2 Jan |
 | Sun 3 Jan, 9:30 PM | Mars Is Tired of Waiting for Us 🔴🥺 | NEW funny: Gary vs the planets | Uploads 2 Jan |
