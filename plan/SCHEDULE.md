@@ -1,6 +1,6 @@
 # Cosmic Plot Twist: Shorts schedule, 23 Dec 2026 to 18 Jan 2027
 
-Updated 1 Jan 2027. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
+Updated 2 Jan 2027. The working copy is `plan/batch-20261223.json` in the cpt-uploads repo. All times are India time. vidIQ's free plan allows 3 uploads a day, so uploads run daily at 1:40 PM and YouTube publishes each Short at the time shown.
 
 ## Newest: 10 funny Shorts, "Gary vs the planets" (asked for on 31 Dec)
 - Gary is a grumpy old fisherman who only wants to fish. In each Short a planet, star or black hole with a giant face rises over the sea and argues with him. Each one is 1:10 or longer.
@@ -53,6 +53,22 @@ Updated 1 Jan 2027. The working copy is `plan/batch-20261223.json` in the cpt-up
 - Voice seems to help, but a race with a winner did well without it.
 - Multi-part stories get almost no views. No more after Ten Minutes Home.
 
+### Checked again on 2 Jan, 1:42 PM (views from vidIQ)
+| Short | Style | Age | Views |
+|---|---|---|---|
+| Uranus (Gary) | Funny | 16 h | 12 |
+| The Moon (Gary) | Funny | 19 h | 22 |
+| Fell through Earth | Trailer style | 25 h | 40 |
+| All the ice melted | Trailer style | 40 h | 21 |
+| 7 billion km, New Year | Narrated | 43 h | 58 |
+| Gold ring | Trailer style | 49 h | 76 |
+| Earth stopped spinning | Trailer style | 67 h | 406 |
+| The Moon fell | Trailer style | 73 h | 187 |
+
+- Everything published since 31 Dec, 1:00 PM is at 12 to 76 views, in every style. So this can't be judged as "Gary doesn't work" yet.
+- The cause is not proven. YouTube confirmed a bug that cut Shorts views on 21 Dec and marked it fixed, but some creators still report it. It could also be how viewers react.
+- Next check: the Shorts feed numbers in YouTube Studio, which needs Saif's desktop app to be open.
+
 ## Being tested
 - Cardboard cut-out look: a 14-second Planet Race test was made on 28 Dec. Waiting for Saif to say if he likes it.
 
@@ -89,9 +105,9 @@ Updated 1 Jan 2027. The working copy is `plan/batch-20261223.json` in the cpt-up
 | Sat 2 Jan, 1:00 PM | Neptune Might Be Raining DIAMONDS Right Now 💎 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=o6B5af4ZzaA) |
 | Sat 2 Jan, 7:00 PM | Pluto Came Back... and He's MAD 😤 | NEW funny: Gary vs the planets | [Uploaded](https://www.youtube.com/watch?v=GW5DYmcVOHw) |
 | Sat 2 Jan, 9:30 PM | The Sun Woke Him Up at 3 AM ☀️😡 | NEW funny: Gary vs the planets | [Uploaded](https://www.youtube.com/watch?v=OFnSUQY_sEY) |
-| Sun 3 Jan, 1:00 PM | When This Star Explodes, You'll See It at NOON 💥 | NEW trailer style, voice | Uploads 2 Jan |
-| Sun 3 Jan, 7:00 PM | A Black Hole Ate My Sandwich 🥪⚫ | NEW funny: Gary vs the planets | Uploads 2 Jan |
-| Sun 3 Jan, 9:30 PM | Mars Is Tired of Waiting for Us 🔴🥺 | NEW funny: Gary vs the planets | Uploads 2 Jan |
+| Sun 3 Jan, 1:00 PM | When This Star Explodes, You'll See It at NOON 💥 | NEW trailer style, voice | [Uploaded](https://www.youtube.com/watch?v=Yuk0LRw9bGg) |
+| Sun 3 Jan, 7:00 PM | A Black Hole Ate My Sandwich 🥪⚫ | NEW funny: Gary vs the planets | [Uploaded](https://www.youtube.com/watch?v=Q7TgL1jq-Gg) |
+| Sun 3 Jan, 9:30 PM | Mars Is Tired of Waiting for Us 🔴🥺 | NEW funny: Gary vs the planets | [Uploaded](https://www.youtube.com/watch?v=X4w4IqvSP1Y) |
 | Mon 4 Jan, 1:00 PM | The Solar Storm That Missed Earth by ONE WEEK ☀️ | NEW trailer style, voice | Uploads 3 Jan |
 | Mon 4 Jan, 7:00 PM | This Asteroid Comes on FRIDAY THE 13TH ☄️😱 | NEW funny: Gary vs the planets | Uploads 3 Jan |
 | Mon 4 Jan, 9:30 PM | Saturn Wanted to Go Swimming 🪐💦 | NEW funny: Gary vs the planets | Uploads 3 Jan |
@@ -99,10 +115,10 @@ Updated 1 Jan 2027. The working copy is `plan/batch-20261223.json` in the cpt-up
 | Tue 5 Jan, 7:00 PM | Jupiter Has a Really Big PIMPLE 😳🔴 | NEW funny: Gary vs the planets | Uploads 4 Jan |
 | Tue 5 Jan, 9:30 PM | Never Let Venus HUG You 🥵 | NEW funny: Gary vs the planets | Uploads 4 Jan |
 | Wed 6 Jan, 1:00 PM | The Universe Could DELETE Itself Without Warning 🫧 | NEW trailer style, voice | Uploads 5 Jan |
-| Wed 6 Jan, 7:00 PM | Same Ball Dropped on 8 Worlds. The Last One Takes a MINUTE 🪨 | 1:20 visual, voice coming | Uploads 5 Jan |
+| Wed 6 Jan, 7:00 PM | Same Ball Dropped on 8 Worlds. The Last One Takes a MINUTE 🪨 | 1:20 visual, voice added | Uploads 5 Jan |
 | Wed 6 Jan, 9:30 PM | This Moon Has 400 Active Volcanoes 🌋 | Narrated | Uploads 5 Jan |
 | Thu 7 Jan, 1:00 PM | 7 Earth-Size Planets Around ONE Tiny Star... and They're REAL 🔴 | NEW trailer style, voice | Uploads 6 Jan |
-| Thu 7 Jan, 7:00 PM | The Speed of Light Is Painfully SLOW 🐌 | 1:20 visual, voice coming | Uploads 6 Jan |
+| Thu 7 Jan, 7:00 PM | The Speed of Light Is Painfully SLOW 🐌 | 1:20 visual, voice added | Uploads 6 Jan |
 | Thu 7 Jan, 9:30 PM | Jump Off This Cliff and You Fall for 12 MINUTES 😳 | Narrated | Uploads 6 Jan |
 | Fri 8 Jan, 1:00 PM | Earth's Shield Has FLIPPED 183 Times. Humans Saw the Last One 🧭 | NEW trailer style, voice | Uploads 7 Jan |
 | Fri 8 Jan, 7:00 PM | How Big Do Space Rocks Get? One Is Coming Back ☄️ | 1:20 visual, voice coming | Uploads 7 Jan |
